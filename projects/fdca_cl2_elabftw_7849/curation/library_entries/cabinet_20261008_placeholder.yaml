@@ -1,0 +1,29 @@
+# Library entry: cabinet -> libraries/organization_library.jsonld
+# A cabinet in a laboratory where containers of the inventory are kept (Organization Library).
+#
+# Fill in the fields without '#'. An optional field is commented out: remove its '# ' to use it.
+# More than one entry: copy the block under 'entries' (from '- name:') once per entry.
+# A value (a mass, a time) is a block: value, unit, kind and source. kind: measured (weighed, read off an
+# instrument), observed (written down by someone, e.g. the opening date on the label), literature (printed
+# by the manufacturer: label, certificate, delivery note), assumed (source then says why).
+# Then check it (nothing is written):
+#   python generator/workflow/library_entries/finish_library_entry.py <this file>
+# and write it into the libraries with --write.
+
+format: library-entry-v1
+type: cabinet
+entered_by: Laura Fadler
+source: "The record names no cabinet of the SVT lab - a DUMMY (Claude Code, 08.10.2026; placeholders allowed by Laura Fadler on 08.10.2026 so that every substance comes from a container of the libraries (Phase_Time_R7, rule 3.10))."
+
+entries:
+  - name: Chemicals cabinet, SVT lab (AVT, RWTH Aachen)
+    id: lab:AVT_SVT_Lab_Cabinet
+    room: lab:AVT_SVT_Lab
+    note: Assumed - where the containers of the FDCA-Cl2 synthesis are taken to be kept (DUMMY, Claude Code, 08.10.2026).
+
+# Written into the libraries by finish_library_entry.py - do not write again.
+written:
+  - at: '2026-10-08T12:50:44Z'
+    by: person:LauraFadler
+    entries: ['lab:AVT_SVT_Lab_Cabinet']
+    libraries: [organization_library.jsonld]

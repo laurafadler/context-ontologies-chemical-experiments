@@ -1,0 +1,34 @@
+# Python bytecode - made anew in every run
+__pycache__/
+*.pyc
+
+# Temporary files of the atomic writing (generator/helpers/file_handling.py)
+*.tmp
+
+# Virtual environment
+.venv/
+
+# Windows / OneDrive system files
+desktop.ini
+Thumbs.db
+
+# Downloaded external vocabularies (QUDT) for check_library_consistency.py - local cache
+cache/
+
+# Report of the answer driver (generator/workflow/answer_driver.py) - written anew in every run
+driver_report.json
+
+# Input data of the series (ELN exports, lab files) belong to other people and are only added
+# once they may be published.
+projects/*/input/
+# Exception: the public example export of the ELN Consortium (AI4Green), so that the demo
+# can be followed.
+!projects/amidation_ai4green_ai4_001/input/
+# Exception: the eLabFTW records of the FDCA-Cl2 series, published with permission of their author.
+!projects/fdca_cl2_elabftw_7849/input/
+!projects/fdca_cl2_elabftw_7849_all_steps/input/
+# Exception: the lab files of the PBA series, published with permission of the people who did the experiments.
+!projects/pba_synthesis/input/
+# The overviews a run writes into the data folders are generated (a copy stands in the
+# crate under file_metadata/).
+projects/*/input/**/*_collected_file_metadata.xlsx

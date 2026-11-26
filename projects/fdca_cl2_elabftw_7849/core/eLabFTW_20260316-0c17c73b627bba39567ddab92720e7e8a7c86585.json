@@ -1,0 +1,97 @@
+{
+  "core_version": 1,
+  "source": {
+    "system": "eLabFTW",
+    "version": "6.0.5",
+    "file": "lennards_eln.eln",
+    "record_id": "20260316-0c17c73b627bba39567ddab92720e7e8a7c86585",
+    "record_url": "https://research.eln.rwth-aachen.de/experiments.php?mode=view&id=8218"
+  },
+  "experiment": {
+    "title": "FDCA-Cl2 Synthesis I",
+    "status": null,
+    "completed": null,
+    "entry_state": "Normal",
+    "entry_created": "2026-03-16T13:17:09+01:00",
+    "entry_modified": "2026-03-16T17:02:05+01:00",
+    "experiment_date": "2026-03-16T00:00:00+01:00",
+    "description_text": "https://pubs.acs.org/doi/10.1021/acs.iecr.5c01863\n7.8047 g (0.05 mol) of FDCA and 20.8198 g (0.175 mol) of SOCl2 were added into a 50 mL three-necked flask. After stirring well, 0.042 g (41 L) of N,N-dimethylformamide was added, and the molar ratio of N,N-dimethylformamide to FDCA was 0.01:1. The flask was ramped up to reflux at a temperature of about 78-87 C. And the reaction was carried out for about 2.0 h under the reflux condition until the reaction solution was a yellowish-green transparent liquid. At the end of the reaction, the excess SOCl2 was distilled under reduced pressure at the original reflux temperature. The remaining solid was recrystallized twice with hexane and dried at 110 C for 12 h. White needle-like crystals of 2,5-furandicarboxylic acid chloride were obtained.\nNote: The FDCA was already slightly yellow, hope is that hexane recrystallization deals with that too.\nBlack stuff after reaction is insoluble in chloroform/ hot heptane. Suggested workup. Dissolve everything in dry chloroform filtrate, the evaporated the chloroform, then do crystalization. Product goes from orange to white after sufficient recrystallizations. As fdcacl2 is practically insoluble in heptane at RT( it melts 80°C) just use more heptane for less recrystallizations and easier heptane removal",
+    "keywords": [],
+    "genre": "experiment"
+  },
+  "people": [
+    {
+      "local_id": "person://b3e0cf6085dca8830e0189871ced7978f241fc877f98f632c2eb63b6c9c3be61?hash_algo=sha256",
+      "given_name": "Lennard",
+      "family_name": "Schulte",
+      "email": null,
+      "orcid": null,
+      "role": "author"
+    }
+  ],
+  "reaction": {},
+  "substances": [],
+  "conditions": [],
+  "results": [],
+  "procedure": {
+    "text": "https://pubs.acs.org/doi/10.1021/acs.iecr.5c01863\n7.8047 g (0.05 mol) of FDCA and 20.8198 g (0.175 mol) of SOCl2 were added into a 50 mL three-necked flask. After stirring well, 0.042 g (41 L) of N,N-dimethylformamide was added, and the molar ratio of N,N-dimethylformamide to FDCA was 0.01:1. The flask was ramped up to reflux at a temperature of about 78-87 C. And the reaction was carried out for about 2.0 h under the reflux condition until the reaction solution was a yellowish-green transparent liquid. At the end of the reaction, the excess SOCl2 was distilled under reduced pressure at the original reflux temperature. The remaining solid was recrystallized twice with hexane and dried at 110 C for 12 h. White needle-like crystals of 2,5-furandicarboxylic acid chloride were obtained.\nNote: The FDCA was already slightly yellow, hope is that hexane recrystallization deals with that too.\nBlack stuff after reaction is insoluble in chloroform/ hot heptane. Suggested workup. Dissolve everything in dry chloroform filtrate, the evaporated the chloroform, then do crystalization. Product goes from orange to white after sufficient recrystallizations. As fdcacl2 is practically insoluble in heptane at RT( it melts 80°C) just use more heptane for less recrystallizations and easier heptane removal",
+    "steps": [
+      {
+        "position": 1,
+        "text": "7.82 gof FDCA and 41.71 g (0.35 mol) of SOCl2 were added into a 100 mL three-necked flask",
+        "status": "unfinished",
+        "time": null
+      },
+      {
+        "position": 2,
+        "text": "After stirring well, 0.073 g (82 L) of N,N-dimethylformamide was added, and the molar ratio of N,N-dimethylformamide to FDCA was 0.01:1.",
+        "status": "unfinished",
+        "time": null
+      },
+      {
+        "position": 3,
+        "text": "The flask was ramped up to reflux at a temperature of about 78-87 C. And the reaction was carried out for about 2.0 h under the reflux condition until the reaction solution was a yellowish-green transparent liquid",
+        "status": "unfinished",
+        "time": null
+      },
+      {
+        "position": 4,
+        "text": "At the end of the reaction, the excess SOCl2 was distilled under reduced pressure at the original reflux temperature.",
+        "status": "unfinished",
+        "time": null
+      },
+      {
+        "position": 5,
+        "text": "The remaining solid was recrystallized twice with hexane and dried at 110 C for 12 h.",
+        "status": "unfinished",
+        "time": null
+      },
+      {
+        "position": 6,
+        "text": "White needle-like crystals of 2,5-furandicarboxylic acid chloride were obtained.",
+        "status": "unfinished",
+        "time": null
+      }
+    ]
+  },
+  "notes": [],
+  "files": [
+    {
+      "path": "./60629758-93ca-499e-87be-635cb3214753/cbbdc030-6728-49c0-9b74-e7ddf093a13f",
+      "name": "17736767384125472950026567567496.jpg",
+      "encoding_format": "application/octet-stream",
+      "size": "1437437",
+      "sha256": "2c036db92e50dd52b7bef059e100cf1a94b19c315f4b5320c7ace31942ae44de"
+    }
+  ],
+  "setup_sheet": null,
+  "unmapped": {
+    "free_fields": [],
+    "linked_records": [
+      {
+        "id": "./a3435805-4685-4204-93a9-6b3f265d7336/",
+        "name": "FDCA-Cl2 Synthesis"
+      }
+    ]
+  }
+}

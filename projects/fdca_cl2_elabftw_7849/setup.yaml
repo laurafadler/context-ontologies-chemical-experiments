@@ -1,0 +1,388 @@
+format: setup-sheet-v1
+
+# Setup sheet of the FDCA-Cl2 synthesis from eLabFTW (record 7849 of Lennard Schulte), variant
+# "only steps 1 and 2": only what is ticked in the ELN is shown (substances into the flask,
+# stirring, DMF added). The variant with all six steps is in projects/fdca_cl2_elabftw_7849_all_steps/.
+# Case study for connecting a second ELN (Laura Fadler, 03.10.2026): completeness and chemical
+# correctness are not the focus.
+#
+# Origin (rule 2.10): the ELN has no structured substances - all amounts stand in the free text
+# of the steps (X). Claude Code wrote the sheet in the night of 02./03.10.2026; what is not in
+# the ELN is an assumption of Claude Code (Laura Fadler: "feel free to make assumptions you are
+# sure of or that you think are sensible"), not confirmed yet.
+
+source: "C: setup sheet written by Claude Code for the eLabFTW case study (night of 02./03.10.2026, assumptions allowed by Laura Fadler; not yet confirmed)"
+
+series:
+  short_name: fdca_cl2_elabftw_7849
+  planned_experiments:                         # empty = unknown
+  completed: true
+  eln_records: [core/eLabFTW_20260219-9a537ac4872dd80d2572fce76311d33d387753c5.json]
+  description: >-
+    FDCA-Cl2 Synthesis - eLabFTW 6.0.5 record 7849 of Lennard Schulte (category Synthesis, team SVT Labor;
+    https://research.eln.rwth-aachen.de/experiments.php?mode=view&id=7849), exported as lennards_eln.eln: the
+    chlorination of 2,5-furandicarboxylic acid with thionyl chloride, DMF as catalyst, after the literature
+    procedure https://doi.org/10.1021/acs.iecr.5c01863. Variant: only steps 1 and 2, the ones ticked as finished in the record (charging, stirring, adding DMF).
+  source:
+    description: "X: ELN eLabFTW 7849, title, category, team, link and the record's text (written by Claude Code, 04.10.2026)"
+    short_name: "C: identifier chosen for the crate (Laura Fadler, 03.10.2026)"
+    completed: "C: completed - the case study is a snapshot of record 7849; the further record of the export (8218) would be a series of its own. Completed also so that the hydrogenation stays the only open crate the tools fall back on (decided by Claude Code, not yet confirmed)"
+
+people:                                        # the ELN names only the author of the record
+  creator: [Lennard Schulte]
+  experimenter: [Lennard Schulte]
+  source: "C: assumed - the author of the record planned and performed the experiment (suggested by Claude Code, not yet confirmed)"
+
+none:                                          # what explicitly does NOT exist
+  categories:
+    - further_values
+    - samples
+    - interfaces
+    - energy_fields
+    - air_species
+    - occurrences
+    - experiment_tasks
+    - profiles
+    - task_details
+    - emptied
+    - reference_sources
+  source: "C: nothing more is known than the record says - assumed for the case study by Claude Code (not yet confirmed)"
+  sources:
+    reference_sources: "C: no document is known for planned or literature values that do not name one (decided by Laura Fadler, 04.10.2026)"
+
+devices:                                       # Library-IDs (Device Library)
+  - three_neck_flask_100mL_01                  # "a 100 mL three-necked flask" (step 1)
+  - bottle_fdca_01                           # placeholder container (Laura Fadler, 08.10.2026)
+  - bottle_thionyl_chloride_01               # placeholder container (Laura Fadler, 08.10.2026)
+  - bottle_dmf_svt_01                        # placeholder container (Laura Fadler, 08.10.2026)
+
+materials:
+  - name: Reaction_Mixture
+    content_of: three_neck_flask_100mL_01
+    phases:
+      - name: Liquid_Phase
+        state: liquid
+        species: [Thionyl chloride, "N,N-Dimethylformamide", "2,5-Furandicarboxylic acid"]
+        dispersion: continuous
+        solvents: [Thionyl chloride]
+    source:
+      state: "C: thionyl chloride is a liquid; the solid FDCA is counted to the liquid phase, as the solid benzoic acid in the amidation (assumed by Claude Code - the record speaks of a suspension only implicitly)"
+      species: "X: ELN eLabFTW 7849, steps 1 and 2 (FDCA, SOCl2, N,N-dimethylformamide)"
+      dispersion: "C: one continuous liquid (assumed by Claude Code)"
+      solvents: "C: thionyl chloride is used in excess (3.5 equivalents) without another solvent - it is the medium (assumed by Claude Code)"
+
+uncontained_streams:                           # one stream per substance added, from its container (placeholders since 08.10.2026)
+  - name: FDCA_Charge
+    from: bottle_fdca_01_opening
+    to: three_neck_flask_100mL_01
+    phases:
+      - {name: FDCA_Phase, state: solid, species: ["2,5-Furandicarboxylic acid"], structure: crystalline, dispersion: continuous}
+    source:
+      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code)"
+      state: "C: FDCA is a solid (assumed by Claude Code)"
+      structure: "C: FDCA is a crystalline powder (assumed by Claude Code)"
+      dispersion: "C: assumed by Claude Code"
+  - name: SOCl2_Charge
+    from: bottle_thionyl_chloride_01_opening
+    to: three_neck_flask_100mL_01
+    phases:
+      - {name: SOCl2_Phase, state: liquid, species: [Thionyl chloride], dispersion: continuous}
+    source:
+      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code)"
+      state: "C: thionyl chloride is a liquid (assumed by Claude Code)"
+      dispersion: "C: assumed by Claude Code"
+  - name: DMF_Charge
+    from: bottle_dmf_svt_01_opening
+    to: three_neck_flask_100mL_01
+    phases:
+      - {name: DMF_Phase, state: liquid, species: ["N,N-Dimethylformamide"], dispersion: continuous}
+    source:
+      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code)"
+      state: "X: ELN eLabFTW 7849, step 2 '0.073 g (82 µL) of N,N-dimethylformamide' - given as a volume, a liquid"
+      dispersion: "C: assumed by Claude Code"
+
+reactions: []                                  # variant steps 1-2: the reaction (reflux, step 3) is not ticked
+                                               # (assumption of Claude Code; source of the answer: that of the sheet)
+
+tasks:                                         # procedure after the steps of the record
+  - name: Weighing FDCA and thionyl chloride
+    type: measurement
+    equipment: []
+    determines: [FDCA_Charge/FDCA_Phase/mass, SOCl2_Charge/SOCl2_Phase/mass]
+    part_of: Establishing the values
+    performers: [Lennard Schulte]
+    description: 'The masses of step 1 of the ELN record: "15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2 were added into a 100 mL three-necked flask". The record''s text (the literature procedure) gives 15.6094 g and 41.6396 g - the step gives what was weighed.'
+    source:
+      name: "C: named after what the task does (suggested by Claude Code)"
+      equipment: "C: not known which balance (assumed by Claude Code)"
+      determines: "C: the masses of the ticked step differ from the literature in the text - read as weighed (assumed by Claude Code)"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      description: "X: ELN eLabFTW 7849, step 1 and the record's text"
+  - name: Experimental procedure               # built by the generator; its start is required
+    times: {start: "2026-02-19T12:40:35+01:00", kind: assumed}
+    source:
+      times: "C: assumed - steps 1 and 2 were done after the creation of the record (19.02.2026 12:40:35) and before both were ticked as finished (19.02.2026 14:05:20, ELN changelog); the record has only the date 19.02.2026 (suggested by Claude Code, not yet confirmed; end as a bound since 04.10.2026)"
+  - name: Assuming the times of the experiment
+    determines: [Experimental procedure/times]
+    description: >-
+      The eLabFTW record gives the date of the experiment (19.02.2026), not its times. Steps 1 and 2
+      are assumed to have been done after the creation of the record (19.02.2026 12:40:35) and before
+      they were first ticked as finished (19.02.2026 14:05:18 and 14:05:20, ELN changelog; ticked
+      again on 20.02.2026 12:06:01 after an edit) - the tick is an upper bound of their end and of the
+      end of the experiment. The usage history of the flask is ordered by these times.
+    performers: [Laura Fadler]
+    source:
+      name: "C: as in the amidation"
+      determines: "C: assumed - steps 1 and 2 were done after the creation of the record (19.02.2026 12:40:35) and before both were ticked as finished (19.02.2026 14:05:20, ELN changelog); the record has only the date 19.02.2026 (suggested by Claude Code, not yet confirmed; end as a bound since 04.10.2026)"
+      description: "E: ELN eLabFTW 7849, experiment_date, entry_created, changelog of the steps"
+      performers: "C: the person who builds the crate makes its assumptions (Laura Fadler, 01.10.2026)"
+  - name: Planning the series                  # built by the generator
+    description: >-
+      Working out how the series is to be run, before any of it happens: what is charged, under which conditions it
+      runs, how long. Here after the literature procedure the record quotes, https://doi.org/10.1021/acs.iecr.5c01863 - the amounts in mol, the DMF
+      and the conditions repeat it.
+    determines: [reaction_table]
+    performers: [Lennard Schulte]
+    source:
+      determines: "C: the amounts in mol and the DMF of step 2 are those of the literature procedure the record quotes - planned (assumed by Claude Code)"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      description: "X: ELN eLabFTW 7849, the record's text opens with the link 'https://pubs.acs.org/doi/10.1021/acs.iecr.5c01863' - the literature procedure these planned values repeat (written into the description - the source of a value stands at its reference, rule 4.1; Laura Fadler, 04.10.2026)"
+  - name: Adding FDCA and thionyl chloride
+    type: transfer
+    part_of: Preparation
+    equipment: [bottle_fdca_01, bottle_thionyl_chloride_01]
+    functions: [Charging]
+    performers: [Lennard Schulte]
+    aims_at: ["2,5-Furandicarboxylic acid from FDCA_Phase to Liquid_Phase", Thionyl chloride from SOCl2_Phase to Liquid_Phase]
+    description: 'Step 1 of the ELN record: "15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2 were added into a 100 mL three-necked flask".'
+    source:
+      aims_at: "X: ELN eLabFTW 7849, step 1 - the two substances it names were added into the flask"
+      name: "X: ELN eLabFTW 7849, step 1 (ticked as finished on 20.02.2026)"
+      type: "C: adding is a transfer into the flask, as in the amidation"
+      equipment: "C: the containers it adds from are assumed placeholders (Laura Fadler, 08.10.2026)"
+      functions: "C: Charging, as the adding tasks of the amidation"
+      part_of: "C: adding comes before the reaction, as in the amidation"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      description: "X: ELN eLabFTW 7849, step 1"
+  - name: Stirring the mixture
+    type: operation
+    part_of: Preparation
+    equipment: [three_neck_flask_100mL_01]
+    functions: [Mixing]
+    performers: [Lennard Schulte]
+    description: 'Step 2 of the ELN record: "After stirring well, 0.073 g (82 µL) of N,N-dimethylformamide was added".'
+    source:
+      name: "X: ELN eLabFTW 7849, step 2 'After stirring well' (ticked as finished on 20.02.2026)"
+      type: "C: stirring is an operation (assumed by Claude Code)"
+      equipment: "C: the flask; the stirrer is not named (assumed by Claude Code)"
+      functions: "C: Mixing - stirring (assumed by Claude Code)"
+      part_of: "C: before the DMF is added, still part of the preparation (assumed by Claude Code)"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      description: "X: ELN eLabFTW 7849, step 2"
+  - name: Adding DMF
+    type: transfer
+    part_of: Preparation
+    equipment: [bottle_dmf_svt_01]
+    functions: [Charging]
+    performers: [Lennard Schulte]
+    aims_at: ["N,N-Dimethylformamide from DMF_Phase to Liquid_Phase"]
+    description: 'Step 2 of the ELN record: "After stirring well, 0.073 g (82 µL) of N,N-dimethylformamide was added, and the molar ratio of N,N-dimethylformamide to FDCA was 0.01:1." Note: 0.073 g of DMF at a density of about 0.944 g/mL are about 77 µL, not 82 µL - the record (and the literature it repeats) is not consistent here; both numbers are kept as given (marked by Claude Code, 04.10.2026, after the review by Claude Chat).'
+    source:
+      aims_at: "X: ELN eLabFTW 7849, step 2 - the DMF was added into the flask"
+      name: "X: ELN eLabFTW 7849, step 2 (ticked as finished on 20.02.2026)"
+      type: "C: adding is a transfer into the flask, as in the amidation"
+      equipment: "C: the containers it adds from are assumed placeholders (Laura Fadler, 08.10.2026)"
+      functions: "C: Charging, as the adding tasks of the amidation"
+      part_of: "C: adding the catalyst comes before the reaction (assumed by Claude Code)"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      description: "X: ELN eLabFTW 7849, step 2"
+  - name: Observing the colour of the FDCA
+    type: observation
+    part_of: Preparation
+    equipment: []
+    performers: [Lennard Schulte]
+    observes: [FDCA_Phase]
+    description: 'Note in the ELN record: "The FDCA was already slightly yellow, hope is that hexane recrystallization deals with that too." - the FDCA charged was slightly yellow.'
+    source:
+      name: "X: ELN eLabFTW 7849, note 'The FDCA was already slightly yellow, hope is that hexane recrystallization deals with that too.'"
+      type: "C: seen by eye - an observation without a value; what was seen stands in the description (Laura Fadler, 04.10.2026)"
+      part_of: "C: before or while charging (assumed by Claude Code)"
+      equipment: "C: by eye (assumed by Claude Code)"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      observes: "X: ELN eLabFTW 7849, note 'The FDCA was already slightly yellow, hope is that hexane recrystallization deals with that too.'"
+      description: "X: ELN eLabFTW 7849, note 'The FDCA was already slightly yellow, hope is that hexane recrystallization deals with that too.'"
+  - name: Preparation
+    equipment: []
+    description: 'Everything done before the main operation starts: charging, setting up, closing the apparatus.'
+    source:
+      description: 'C: the standard description of the fixed shell (generator)'
+      software: 'C: a fixed shell of the procedure, it holds its parts and uses no equipment of its own (decided by Laura Fadler, 03.10.2026)'
+      aims_at: 'C: a fixed shell of the procedure, it holds its parts and uses no equipment of its own (decided by Laura Fadler, 03.10.2026)'
+      equipment: 'C: a fixed shell of the procedure, it holds its parts and uses no equipment of its own (decided by Laura Fadler, 03.10.2026)'
+  - name: Main operation
+    equipment: []
+    description: 'The main part of the run - for a reaction, the time during which it takes place, with what is done meanwhile (stirring, heating, cooling, feeding).'
+    source:
+      description: 'C: the standard description of the fixed shell (generator)'
+      software: 'C: a fixed shell of the procedure, it holds its parts and uses no equipment of its own (decided by Laura Fadler, 03.10.2026)'
+      aims_at: 'C: a fixed shell of the procedure, it holds its parts and uses no equipment of its own (decided by Laura Fadler, 03.10.2026)'
+      equipment: 'C: a fixed shell of the procedure, it holds its parts and uses no equipment of its own (decided by Laura Fadler, 03.10.2026)'
+  - name: Work-up
+    equipment: []
+    description: 'Everything done after the main operation: sampling, emptying, separating, washing, concentrating, purifying, analysing.'
+    source:
+      description: 'C: the standard description of the fixed shell (generator)'
+      software: 'C: a fixed shell of the procedure, it holds its parts and uses no equipment of its own (decided by Laura Fadler, 03.10.2026)'
+      aims_at: 'C: a fixed shell of the procedure, it holds its parts and uses no equipment of its own (decided by Laura Fadler, 03.10.2026)'
+      equipment: 'C: a fixed shell of the procedure, it holds its parts and uses no equipment of its own (decided by Laura Fadler, 03.10.2026)'
+
+values:                                        # values by hand from the free text of the steps (X)
+  - at: FDCA_Charge/FDCA_Phase
+    experiment: 1
+    quantity: mass
+    value: 15.66
+    unit: g
+    kind: measured
+    exact: true
+    determined_by: Weighing FDCA and thionyl chloride
+    source:
+      value: "X: ELN eLabFTW 7849, step 1 '15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2'"
+      unit: "X: ELN eLabFTW 7849, step 1 '15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2'"
+      kind: "C: the masses of the ticked step differ from the literature in the text - read as weighed (assumed by Claude Code)"
+      exact: "C: the step gives numbers, not ranges (assumed by Claude Code)"
+      determined_by: "C: the masses of the ticked step differ from the literature in the text - read as weighed (assumed by Claude Code)"
+  - at: FDCA_Charge/FDCA_Phase
+    of: "2,5-Furandicarboxylic acid"
+    experiment: 1
+    quantity: amountofsubstance
+    value: 0.1
+    unit: mol
+    kind: planned
+    exact: true
+    group: reaction_table
+    document: "https://doi.org/10.1021/acs.iecr.5c01863"
+    source:
+      document: "X: ELN eLabFTW 7849, the record's text opens with the link 'https://pubs.acs.org/doi/10.1021/acs.iecr.5c01863' - the literature procedure these planned values repeat"
+      value: "X: ELN eLabFTW 7849, step 1 '15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2'"
+      unit: "X: ELN eLabFTW 7849, step 1 '15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2'"
+      kind: "C: the amounts in mol are those of the literature procedure - planned (assumed by Claude Code)"
+      exact: "C: the step gives numbers, not ranges (assumed by Claude Code)"
+  - at: SOCl2_Charge/SOCl2_Phase
+    experiment: 1
+    quantity: mass
+    value: 41.71
+    unit: g
+    kind: measured
+    exact: true
+    determined_by: Weighing FDCA and thionyl chloride
+    source:
+      value: "X: ELN eLabFTW 7849, step 1 '15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2'"
+      unit: "X: ELN eLabFTW 7849, step 1 '15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2'"
+      kind: "C: the masses of the ticked step differ from the literature in the text - read as weighed (assumed by Claude Code)"
+      exact: "C: the step gives numbers, not ranges (assumed by Claude Code)"
+      determined_by: "C: the masses of the ticked step differ from the literature in the text - read as weighed (assumed by Claude Code)"
+  - at: SOCl2_Charge/SOCl2_Phase
+    of: Thionyl chloride
+    experiment: 1
+    quantity: amountofsubstance
+    value: 0.35
+    unit: mol
+    kind: planned
+    exact: true
+    group: reaction_table
+    document: "https://doi.org/10.1021/acs.iecr.5c01863"
+    source:
+      document: "X: ELN eLabFTW 7849, the record's text opens with the link 'https://pubs.acs.org/doi/10.1021/acs.iecr.5c01863' - the literature procedure these planned values repeat"
+      value: "X: ELN eLabFTW 7849, step 1 '15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2'"
+      unit: "X: ELN eLabFTW 7849, step 1 '15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2'"
+      kind: "C: the amounts in mol are those of the literature procedure - planned (assumed by Claude Code)"
+      exact: "C: the step gives numbers, not ranges (assumed by Claude Code)"
+  - at: DMF_Charge/DMF_Phase
+    experiment: 1
+    quantity: mass
+    value: 0.073
+    unit: g
+    kind: planned
+    exact: true
+    group: reaction_table
+    document: "https://doi.org/10.1021/acs.iecr.5c01863"
+    source:
+      document: "X: ELN eLabFTW 7849, the record's text opens with the link 'https://pubs.acs.org/doi/10.1021/acs.iecr.5c01863' - the literature procedure these planned values repeat"
+      value: "X: ELN eLabFTW 7849, step 2 '0.073 g (82 µL) of N,N-dimethylformamide' (µ written as the Symbol-font character U+F06D)"
+      unit: "X: ELN eLabFTW 7849, step 2 '0.073 g (82 µL) of N,N-dimethylformamide' (µ written as the Symbol-font character U+F06D)"
+      kind: "C: the same numbers as the literature procedure in the text - planned (assumed by Claude Code)"
+      exact: "C: the step gives numbers, not ranges (assumed by Claude Code)"
+  - at: DMF_Charge/DMF_Phase
+    experiment: 1
+    quantity: volume
+    value: 82
+    unit: µL
+    kind: planned
+    exact: true
+    group: reaction_table
+    document: "https://doi.org/10.1021/acs.iecr.5c01863"
+    source:
+      document: "X: ELN eLabFTW 7849, the record's text opens with the link 'https://pubs.acs.org/doi/10.1021/acs.iecr.5c01863' - the literature procedure these planned values repeat"
+      value: "X: ELN eLabFTW 7849, step 2 '82 µL' (µ written as the Symbol-font character U+F06D). 0.073 g of DMF at a density of about 0.944 g/mL are about 77 µL, not 82 µL - the record (and the literature it repeats) is not consistent here; both numbers are kept as given (marked by Claude Code, 04.10.2026, after the review by Claude Chat)"
+      unit: "X: ELN eLabFTW 7849, step 2 'µL' (microlitre in the unit table since 03.10.2026)"
+      kind: "C: the same numbers as the literature procedure in the text - planned (assumed by Claude Code)"
+      exact: "C: the step gives numbers, not ranges (assumed by Claude Code)"
+  - at: task:Adding FDCA and thionyl chloride
+    experiment: 1
+    quantity: end_time
+    upper: "2026-02-19T14:05:20+01:00"
+    kind: assumed
+    exact: false
+    determined_by: Assuming the times of the experiment
+    source:
+      upper: "E: ELN eLabFTW 7849, changelog: the steps were ticked as finished on 19.02.2026 at 14:05:18 and 14:05:20 (and, after an edit on 20.02.2026 08:45, again at 12:06:01) - which tick belongs to which step the log does not say, so the later one bounds both; done before they were ticked (assumed by Claude Code, 04.10.2026)"
+      kind: "C: an upper bound from the ELN log - assumed, as the times of the experiment (Claude Code, 04.10.2026)"
+      exact: "C: only a bound - the step was done before it was ticked"
+      determined_by: "C: the assumption of the times of the experiment"
+  - at: task:Stirring the mixture
+    experiment: 1
+    quantity: end_time
+    upper: "2026-02-19T14:05:20+01:00"
+    kind: assumed
+    exact: false
+    determined_by: Assuming the times of the experiment
+    source:
+      upper: "E: ELN eLabFTW 7849, changelog: the steps were ticked as finished on 19.02.2026 at 14:05:18 and 14:05:20 (and, after an edit on 20.02.2026 08:45, again at 12:06:01) - which tick belongs to which step the log does not say, so the later one bounds both; done before they were ticked (assumed by Claude Code, 04.10.2026)"
+      kind: "C: an upper bound from the ELN log - assumed, as the times of the experiment (Claude Code, 04.10.2026)"
+      exact: "C: only a bound - the step was done before it was ticked"
+      determined_by: "C: the assumption of the times of the experiment"
+  - at: task:Adding DMF
+    experiment: 1
+    quantity: end_time
+    upper: "2026-02-19T14:05:20+01:00"
+    kind: assumed
+    exact: false
+    determined_by: Assuming the times of the experiment
+    source:
+      upper: "E: ELN eLabFTW 7849, changelog: the steps were ticked as finished on 19.02.2026 at 14:05:18 and 14:05:20 (and, after an edit on 20.02.2026 08:45, again at 12:06:01) - which tick belongs to which step the log does not say, so the later one bounds both; done before they were ticked (assumed by Claude Code, 04.10.2026)"
+      kind: "C: an upper bound from the ELN log - assumed, as the times of the experiment (Claude Code, 04.10.2026)"
+      exact: "C: only a bound - the step was done before it was ticked"
+      determined_by: "C: the assumption of the times of the experiment"
+  - at: task:Experimental procedure
+    experiment: 1
+    quantity: end_time
+    upper: "2026-02-19T14:05:20+01:00"
+    kind: assumed
+    exact: false
+    determined_by: Assuming the times of the experiment
+    source:
+      upper: "E: ELN eLabFTW 7849, changelog: the steps were ticked as finished on 19.02.2026 at 14:05:18 and 14:05:20 (and, after an edit on 20.02.2026 08:45, again at 12:06:01) - which tick belongs to which step the log does not say, so the later one bounds both; done before they were ticked (assumed by Claude Code, 04.10.2026)"
+      kind: "C: an upper bound from the ELN log - assumed, as the times of the experiment (Claude Code, 04.10.2026)"
+      exact: "C: only a bound - the step was done before it was ticked"
+      determined_by: "C: the assumption of the times of the experiment"
+
+files:                                         # the ELN export as a file of the crate (04.10.2026)
+  - name: lennards_eln.eln
+    from: Planning the series
+    creator: ''
+    source:
+      from: "C: assumed - the record the export holds was written in the planning of the series; that the export comes from a task is decided by Laura Fadler (08.10.2026, rule 4a.2: every file has a generating task), which one is assumed by Claude Code"
+      creator: "C: who exported the ELN record is not known (Claude Code, 04.10.2026)"
+
+open:                                          # open questions of the exploratory run (open_questions.py --write-sheet):
+                                               # fill in answer - left empty = still open, '' = none on purpose
