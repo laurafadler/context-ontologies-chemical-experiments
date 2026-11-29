@@ -119,7 +119,36 @@ If you use this work, please cite the thesis:
 Laura Fadler. *From Data to Knowledge in Automated Laboratories: Semantic Enrichment of
 Experimental Data.* Master thesis, RWTH Aachen University, 2026.
 
+
+## Acknowledgements and sources of the data
+
+The example series are based on data that others kindly made available:
+
+- **Chlorination of FDCA** (`fdca_cl2_elabftw_7849`, `fdca_cl2_elabftw_7849_all_steps`): Lennard Schulte
+  (Chair of Process Systems Engineering, RWTH Aachen University) provided the eLabFTW record.
+- **Wood fractionation** (`chemotion_example`): Congjian Lin contributed to the Chemotion ELN setup and provided the demo dataset on which this series is based.
+- **Synthesis of Prussian blue analogues** (`pba_synthesis`): Chuyue Li shared the data, and Meng Kong
+  described the experiments together with me.
+- **Amidation** (`amidation_ai4green_ai4_001`): the public AI4Green example export from the repository
+  of the ELN Consortium, [TheELNFileFormat](https://github.com/TheELNConsortium/TheELNFileFormat).
+- **Hydrogenation** (`hydrogenation_rdy_2026_09`): a case study from the lecture material
+  "Kinetics and Mass Transfer in Multiphase Catalytic Hydrogenations" by Alexei A. Lapkin (2016).
+
+Many thanks to all of them.
+
+
 ## Licence
 
-No licence has been chosen yet. You are welcome to read and discuss everything here; please ask
-before reusing the material elsewhere.
+## Licence
+
+Unless stated otherwise, the contents of this repository are licensed under the
+[Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+(see [`LICENSE`](LICENSE.txt)). If you reuse material from this repository, please cite the thesis as given above.
+
+Third-party material keeps its own licence:
+- `projects/amidation_ai4green_ai4_001/input/eln/ai4green_export_workbook_2024-08-27.eln` (and its copy in
+  `input/additional_files_for_crate/`): example export from
+  [TheELNFileFormat](https://github.com/TheELNConsortium/TheELNFileFormat), MIT licence.
+- `projects/fdca_cl2_elabftw_7849/` and `projects/fdca_cl2_elabftw_7849_all_steps/`: based on an eLabFTW
+  export licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); these
+  folders are licensed under CC BY-NC-SA 4.0 as well.
