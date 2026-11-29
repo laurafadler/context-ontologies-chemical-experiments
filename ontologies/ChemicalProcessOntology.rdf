@@ -406,7 +406,7 @@
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#hasLayerCoverage">
         <rdfs:domain rdf:resource="http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#LayerForm"/>
         <rdfs:range rdf:resource="http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#LayerCoverage"/>
-        <rdfs:comment xml:lang="en">Links a layer form to whether the layer covers the whole surface it lies on or only a part of it, for example a stirring bar fully coated with PTFE or a coating that covers only the lower part of a vessel. Deliberately just these two; where exactly a partial layer lies is not described. A term stated once in the library and read through hlo:specializationOf (rule 3.6 of the crate rules).</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a layer form to whether the layer covers the whole surface it lies on or only a part of it, for example a stirring bar fully coated with polytetrafluoroethylene (PTFE) or a coating that covers only the lower part of a vessel. Deliberately just these two; where exactly a partial layer lies is not described. A term stated once in the library and read through hlo:specializationOf (rule 3.6 of the crate rules).</rdfs:comment>
     </owl:ObjectProperty>
     
 
@@ -1381,7 +1381,7 @@ If an Experimental Series has an Experimenter, it should be the same one in ever
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#hasReversibility">
         <rdfs:domain rdf:resource="http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#ElementaryReaction"/>
         <rdfs:range rdf:resource="http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#Reversibility"/>
-        <rdfs:comment xml:lang="en">Links an elementary reaction to its reversibility: whether it runs in one direction only or in both. The reversibility of a stoichiometric reaction can then be inferred from the mechanisms and elementary reactions that describe it. The values cpo:Reversible and cpo:Irreversible are the individuals of cpo:Reversibility.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links an elementary reaction to its reversibility: whether it is treated as running in one direction only or in both. The reversibility of a stoichiometric reaction can then be inferred from the mechanisms and elementary reactions that describe it. The values cpo:Reversible and cpo:Irreversible are the individuals of cpo:Reversibility.</rdfs:comment>
     </owl:ObjectProperty>
     
 
@@ -1410,7 +1410,7 @@ If an Experimental Series has an Experimenter, it should be the same one in ever
 
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#hasSOP">
         <rdfs:domain rdf:resource="http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#ExperimentEntity"/>
-        <rdfs:comment xml:lang="en">Links an experiment or a series to the standard operating procedure (SOP) used for it.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links an experiment or a series to the standard operating procedure used for it.</rdfs:comment>
     </owl:ObjectProperty>
     
 
@@ -2400,7 +2400,7 @@ SampleCollection is not used in this project - a series of samples is carried by
 
     <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#hasSMILES">
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-        <rdfs:comment xml:lang="en">Gives the simplified molecular-input line-entry system (SMILES) string of a chemical entity, as text.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Gives the Simplified Molecular Input Line Entry System (SMILES) string of a chemical entity, as text.</rdfs:comment>
     </owl:DatatypeProperty>
     
 
@@ -2429,7 +2429,7 @@ SampleCollection is not used in this project - a series of samples is carried by
 
     <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#hasStorageLocation">
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-        <rdfs:comment xml:lang="en">Gives the place where a file is kept outside the crate, as a path relative to the project or a URL. This will be adapted once it is decided on which server or in which database the files are stored.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Gives the place where a file is kept outside the crate, as a path relative to the project or a Uniform Resource Locator (URL). This will be adapted once it is decided on which server or in which database the files are stored.</rdfs:comment>
     </owl:DatatypeProperty>
     
 
@@ -2488,7 +2488,7 @@ SampleCollection is not used in this project - a series of samples is carried by
     <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#isSingleUse">
         <rdfs:domain rdf:resource="http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#Device"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
-        <rdfs:comment xml:lang="en">States whether every use of a device template is a new specimen, such as a gas chromatography (GC) vial or a disposable syringe, as true or false. Only a template (hlo:Template) carries it (checked by hlo:SingleUse_OnlyTemplate_Shape). Such a template has no exemplars in the library, and its copies in a crate specialize the template directly: the vials of experiments 1 and 2 are two different pieces of glass, whereas a reactor used in both experiments is the same device. Since the levels look the same in both cases, this difference has to be stated explicitly. A single-use device has no history: cpo:hasUsageHistory, cpo:lastUsedTime, cpo:lastUsedPurpose, cpo:hasCalibrationHistory, cpo:lastCalibratedTime, cpo:hasServiceHistory, and cpo:lastServicedTime stay empty on purpose, and requirements that ask for a history skip such devices. Absent or false means the ordinary case: one device, recognizable across experiments, with a history; a syringe that is rinsed and reused is such a device.</rdfs:comment>
+        <rdfs:comment xml:lang="en">States whether every use of a device template is a new specimen, such as a gas chromatography vial or a disposable syringe, as true or false. Only a template (hlo:Template) carries it (checked by hlo:SingleUse_OnlyTemplate_Shape). Such a template has no exemplars in the library, and its copies in a crate specialize the template directly: the vials of experiments 1 and 2 are two different pieces of glass, whereas a reactor used in both experiments is the same device. Since the levels look the same in both cases, this difference has to be stated explicitly. A single-use device has no history: cpo:hasUsageHistory, cpo:lastUsedTime, cpo:lastUsedPurpose, cpo:hasCalibrationHistory, cpo:lastCalibratedTime, cpo:hasServiceHistory, and cpo:lastServicedTime stay empty on purpose, and requirements that ask for a history skip such devices. Absent or false means the ordinary case: one device, recognizable across experiments, with a history; a syringe that is rinsed and reused is such a device.</rdfs:comment>
     </owl:DatatypeProperty>
     
 
@@ -3973,7 +3973,7 @@ SampleCollection is not used in this project - a series of samples is carried by
                 <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#ElementaryReaction"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:comment xml:lang="en">The set of elementary reactions that together explain an overall stoichiometric reaction.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The set of elementary reactions that together explain an overall stoichiometric reaction; lumped reactions have no mechanism in the CPO so far.</rdfs:comment>
     </owl:Class>
     
 
@@ -4028,7 +4028,7 @@ SampleCollection is not used in this project - a series of samples is carried by
                 </owl:oneOf>
             </owl:Class>
         </owl:equivalentClass>
-        <rdfs:comment xml:lang="en">Whether an elementary reaction runs in one direction only or in both. Its individuals are the possible values of cpo:hasReversibility.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Whether an elementary reaction is treated as running in one direction only, because its reverse reaction is negligible, or in both. Its individuals are the possible values of cpo:hasReversibility.</rdfs:comment>
     </owl:Class>
     
 
@@ -4271,7 +4271,7 @@ SampleCollection is not used in this project - a series of samples is carried by
     <!-- http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#StorageCabinet -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#StorageCabinet">
-        <rdfs:comment xml:lang="en">A place where containers of chemicals are kept - a cabinet, a fridge, a gas cabinet, a fume hood used for storage. Not a device: it takes no part in a process. It stands in a room (cpo:locatedInsideOf a cpo:Room), and a container stands in it (cpo:locatedInsideOf). Kept in the organization library.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A place within a room where containers of chemicals are kept - a cabinet, a fridge, a gas cabinet, a fume hood used for storage. Not a device: it takes no part in a process. It stands in a room (cpo:locatedInsideOf a cpo:Room), and a container stands in it (cpo:locatedInsideOf). Kept in the organization library.</rdfs:comment>
     </owl:Class>
     
 
@@ -4917,7 +4917,7 @@ an ORCID ID</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#Irreversible">
         <rdf:type rdf:resource="http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#Reversibility"/>
-        <rdfs:comment xml:lang="en">A cpo:Reversibility for an elementary reaction that runs in one direction only.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A cpo:Reversibility for an elementary reaction whose reverse reaction is negligible, so that it is treated as running in one direction only.</rdfs:comment>
     </owl:NamedIndividual>
     
 
@@ -5011,7 +5011,7 @@ an ORCID ID</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#Reversible">
         <rdf:type rdf:resource="http://www.semanticweb.org/lf576/ontologies/2026/7/ChemicalProcessOntology#Reversibility"/>
-        <rdfs:comment xml:lang="en">A cpo:Reversibility for an elementary reaction that runs in both directions.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A cpo:Reversibility for an elementary reaction that runs in both directions to a relevant extent.</rdfs:comment>
     </owl:NamedIndividual>
     
 

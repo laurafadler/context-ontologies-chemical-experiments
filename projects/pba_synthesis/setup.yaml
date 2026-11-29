@@ -20,7 +20,7 @@ format: setup-sheet-v1
 # emptying the waste beaker, the times of filling, priming and rinsing, the vent and the balance) and of 2026-10-14
 # (the stock solutions, the 1:1 mixing in experiment 2, where the salts are kept) are in the sheet and the libraries.
 
-source: "C: written by Claude Code (2026-10-07) from the draft sheet; decisions by Laura Fadler and Meng Kong as cited - assumed by Claude Code where marked ASSUMPTION"
+source: "C: written by Claude Code (2026-10-07) from the draft sheet; decisions by Laura Fadler and Meng Kong as cited - assumed by Claude Code where marked ASSUMPTION, confirmed by Laura Fadler on 29.11.2026"
 
 series:
   short_name: pba_synthesis
@@ -38,7 +38,7 @@ series:
   source:
     short_name: "C: identifier chosen for the crate (Laura Fadler, 2026-10-05)"
     eln_records: "C: the series has no ELN record (Laura Fadler, 2026-10-05)"
-    description: "C: written by Claude Code from the notes of the series and the stock solutions (Laura Fadler, Meng Kong, 2026-10-05/06/07)"
+    description: "C: written by Claude Code from the notes of the series and the stock solutions (Laura Fadler, Meng Kong, 2026-10-05/06/07), confirmed by Laura Fadler on 29.11.2026"
     planned_experiments: "C: 126 experiments planned in the series - Meng Kong, given by Laura Fadler (2026-10-07)"
 
 people:                                        # names as in libraries/people_library.jsonld
@@ -47,9 +47,9 @@ people:                                        # names as in libraries/people_li
   source: "C: Meng Kong planned, Chuyue Li performed the experiments (Laura Fadler, 2026-10-05)"
 
 none:
-  # ASSUMPTION (2026-10-07): nothing is known of these
+  # ASSUMPTION (2026-10-07): nothing is known of these - confirmed by Laura Fadler on 29.11.2026
   categories: [samples, energy_fields, air_species, profiles, emptied, reference_sources, task_details]
-  source: "C: nothing known of samples, energy fields, further air species, set profiles, emptied containers, documents of planned values, task details beyond the sheet - assumed by Claude Code (2026-10-07), to be confirmed by Meng Kong"
+  source: "C: nothing known of samples, energy fields, further air species, set profiles, emptied containers, documents of planned values, task details beyond the sheet - assumed by Claude Code (2026-10-07), confirmed by Laura Fadler on 29.11.2026"
 
 devices:                                       # IDs of libraries/device_library.jsonld; parts come along (hasPart)
   - k1_reactor_001                             # brings housing, capillaries T1-T3, outlet tip
@@ -83,7 +83,7 @@ devices:                                       # IDs of libraries/device_library
   - falcon_tube_50mL
   - bench_L208_K1
   - clamp_stand_L208_K1
-devices_source: "C: the K1 Start system of Lab 208 as entered into the device library (projects/pba_synthesis/curation/archive/add_k1_system.py; structure and assumptions agreed with Laura Fadler, entered by Claude Code, 2026-10-05); the stock solutions as made up before the series (curation/archive/add_pba_stock_solutions.py; Laura Fadler and Meng Kong, 2026-10-07)"
+devices_source: "C: the K1 Start system of Lab 208 as entered into the device library (projects/pba_synthesis/curation/archive/add_k1_system.py; structure and assumptions agreed with Laura Fadler, entered by Claude Code, 2026-10-05); the stock solutions as made up before the series (curation/archive/add_pba_stock_solutions.py; Laura Fadler and Meng Kong, 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
 empty_cavities: [gl45_cap_two_ports_01, gl45_cap_two_ports_02]   # cavity holds nothing but the gas around it
 empty_cavities_source: 'C: the caps sit on their bottles - their cavity takes in the neck, the gas in it is the headspace of the bottle (Laura Fadler, 2026-10-08)'
 
@@ -107,7 +107,7 @@ materials:
         solvents: [Water]
       - name: Bottle_1_Headspace_Phase
         state: gaseous
-        species: [Nitrogen, Oxygen]           # ASSUMPTION (2026-10-05): lab air as in the hydrogenation
+        species: [Nitrogen, Oxygen]           # ASSUMPTION (2026-10-05): lab air as in the hydrogenation - confirmed by Laura Fadler on 29.11.2026
         dispersion: continuous
     source:
       species: "C: reagent A is potassium ferrocyanide in water, bottle no. 1 (Laura Fadler, 2026-10-05); in solution as ions (Laura Fadler and Meng Kong, 2026-10-06), poured from its stock solution (Laura Fadler and Meng Kong, 2026-10-07)"
@@ -123,7 +123,7 @@ materials:
         solvents: [Water]
       - name: Bottle_2_Headspace_Phase
         state: gaseous
-        species: [Nitrogen, Oxygen]           # ASSUMPTION (2026-10-05): lab air
+        species: [Nitrogen, Oxygen]           # ASSUMPTION (2026-10-05): lab air - confirmed by Laura Fadler on 29.11.2026
         dispersion: continuous
     source:
       species: "C: reagent B is nickel(II) chloride in water, in experiment 2 mixed with manganese(II) nitrate, bottle no. 2 (Laura Fadler, 2026-10-05); in solution as ions, poured from the stock solutions (Laura Fadler and Meng Kong, 2026-10-07) (manganese(II) nitrate instead of the chloride: Laura Fadler and Meng Kong, 2026-10-08)"
@@ -141,8 +141,8 @@ materials:
     to_phase: Stream_A_Pump_Head_Phase
     from_phase: Solution_A_Phase
     source:
-      from_phase: "C: phases joined by their kind - the suction tubes draw from the liquid (Laura Fadler 2026-10-06), the poured solution goes into the liquid of the bottle (answered by Claude Code 2026-10-07)"
-      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
+      from_phase: "C: phases joined by their kind - the suction tubes draw from the liquid (Laura Fadler 2026-10-06), the poured solution goes into the liquid of the bottle (answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
+      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
   - name: Stream_A_Pump_Head
     content_of: k1_pump_A_head
     kind: stream
@@ -152,7 +152,7 @@ materials:
       - {name: Stream_A_Pump_Head_Phase, state: liquid, species: [Water, Potassium ion, Ferrocyanide ion, Sulfuric acid], dispersion: continuous, solvents: [Water]}
     to_phase: Stream_A_Feed_Phase
     source:
-      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
+      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
   - name: Stream_A_Feed
     content_of: k1_tube_A_feed
     kind: stream
@@ -164,7 +164,7 @@ materials:
   # zone) liquid A as a film with the air core in the middle - both continuous, no reaction.
     to_phase: Stream_T2_Around_T1_Phase
     source:
-      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
+      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
   - name: Stream_T2_Around_T1
     content_of: k1_reactor_001_capillary_T2_around_T1
     kind: stream
@@ -174,7 +174,7 @@ materials:
       - {name: Stream_T2_Around_T1_Phase, state: liquid, species: [Water, Potassium ion, Ferrocyanide ion, Sulfuric acid], dispersion: continuous, solvents: [Water]}
     to_phase: Contact_Zone_Liquid_Phase
     source:
-      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
+      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
   - name: Contact_Zone
     content_of: k1_reactor_001_capillary_T2_contact_zone
     kind: stream
@@ -188,9 +188,9 @@ materials:
     to_phase: {Contact_Zone_Liquid_Phase: Contact_Zone_Liquid_Phase, Contact_Zone_Gas_Phase: Contact_Zone_Gas_Phase}
     to_opens_into: {Contact_Zone_Liquid_Phase: Mixing_Zone_Liquid_Phase, Contact_Zone_Gas_Phase: Mixing_Zone_Gas_Phase}
     source:
-      to_opens_into: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
-      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
-      from_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
+      to_opens_into: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
+      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
+      from_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
       crossing_phases: "C: in the contact zone, the mixing zone and the outlet tip the phases flow on together, the air core continuous (Laura Fadler, 2026-10-06)"
       dispersion: "C: the air core runs through T2 and T3 as a continuous gas phase (Laura Fadler, 2026-10-06)"
 
@@ -205,8 +205,8 @@ materials:
     to_phase: Stream_B_Pump_Head_Phase
     from_phase: Solution_B_Phase
     source:
-      from_phase: "C: phases joined by their kind - the suction tubes draw from the liquid (Laura Fadler 2026-10-06), the poured solution goes into the liquid of the bottle (answered by Claude Code 2026-10-07)"
-      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
+      from_phase: "C: phases joined by their kind - the suction tubes draw from the liquid (Laura Fadler 2026-10-06), the poured solution goes into the liquid of the bottle (answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
+      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
   - name: Stream_B_Pump_Head
     content_of: k1_pump_B_head
     kind: stream
@@ -216,7 +216,7 @@ materials:
       - {name: Stream_B_Pump_Head_Phase, state: liquid, species: [Water, Nickel(II) ion, Manganese(II) ion, Chloride ion, Nitrate ion, Sulfuric acid], dispersion: continuous, solvents: [Water]}
     to_phase: Stream_B_Feed_Phase
     source:
-      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
+      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
   - name: Stream_B_Feed
     content_of: k1_tube_B_feed
     kind: stream
@@ -230,7 +230,7 @@ materials:
   # material library, which the generator takes itself - no uncontained stream.
     to_phase: Stream_T3_Around_T2_Phase
     source:
-      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
+      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
   - name: Stream_Air_Supply
     content_of: k1_tube_air_supply
     kind: stream
@@ -241,8 +241,8 @@ materials:
     from_phase: "Compressed air (gas) SeriesSpecific"
     to_phase: Stream_Air_MFC_Phase
     source:
-      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
-      from_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
+      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
+      from_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
   - name: Stream_Air_MFC
     content_of: k1_mfc_flow_channel
     kind: stream
@@ -252,7 +252,7 @@ materials:
       - {name: Stream_Air_MFC_Phase, state: gaseous, species: [Nitrogen, Oxygen], dispersion: continuous}
     to_phase: Stream_Air_Feed_Phase
     source:
-      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
+      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
   - name: Stream_Air_Feed
     content_of: k1_tube_air_feed
     kind: stream
@@ -262,7 +262,7 @@ materials:
       - {name: Stream_Air_Feed_Phase, state: gaseous, species: [Nitrogen, Oxygen], dispersion: continuous}
     to_phase: Stream_T1_Phase
     source:
-      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
+      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
   - name: Stream_T1
     content_of: k1_reactor_001_capillary_T1
     kind: stream
@@ -274,7 +274,7 @@ materials:
   # --- T3, mixing zone, outlet tip, beaker ---
     to_phase: Contact_Zone_Gas_Phase
     source:
-      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
+      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
   - name: Stream_T3_Around_T2
     content_of: k1_reactor_001_capillary_T3_around_T2
     kind: stream
@@ -285,7 +285,7 @@ materials:
   # The mixing zone: the last 50 mm of T3, after T2 ends - only here do the liquids meet and react.
     to_phase: Mixing_Zone_Liquid_Phase
     source:
-      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
+      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
   - name: Mixing_Zone
     content_of: k1_reactor_001_capillary_T3_mixing_zone
     kind: stream
@@ -301,7 +301,7 @@ materials:
         state: solid
         species: [Nickel hexacyanoferrate(II), Nickel manganese hexacyanoferrate(II)]
         dispersion: dispersed
-        structure: crystalline                 # ASSUMPTION (2026-10-05): PBA precipitates are crystalline - "Meng fragen", C
+        structure: crystalline                 # ASSUMPTION (2026-10-05): PBA precipitates are crystalline - "Meng fragen", C - confirmed by Laura Fadler on 29.11.2026
       - name: Mixing_Zone_Gas_Phase
         state: gaseous
         species: [Nitrogen, Oxygen]
@@ -311,12 +311,12 @@ materials:
     to_phase: {Mixing_Zone_Solid_Phase: Mixing_Zone_Solid_Phase, Mixing_Zone_Liquid_Phase: Mixing_Zone_Liquid_Phase, Mixing_Zone_Gas_Phase: Mixing_Zone_Gas_Phase}
     to_opens_into: {Mixing_Zone_Solid_Phase: Outlet_Solid_Phase, Mixing_Zone_Liquid_Phase: Outlet_Liquid_Phase, Mixing_Zone_Gas_Phase: Outlet_Gas_Phase}
     source:
-      to_opens_into: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
-      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
-      from_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
+      to_opens_into: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
+      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
+      from_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
       crossing_phases: "C: in the contact zone, the mixing zone and the outlet tip the phases flow on together, the air core continuous (Laura Fadler, 2026-10-06)"
       species: "C: in the mixing zone the two solutions meet and the PBA precipitates from the ions, with the air core (Laura Fadler, 2026-10-05; net-ionic, 2026-10-06); potassium, chloride and nitrate stay as spectator ions"
-      structure: "C: crystalline - assumed by Claude Code (2026-10-05); not known (Laura Fadler and Meng Kong, 2026-10-07), so kept as an assumption"
+      structure: "C: crystalline - assumed by Claude Code (2026-10-05); not known (Laura Fadler and Meng Kong, 2026-10-07), so kept as an assumption, confirmed by Laura Fadler on 29.11.2026"
       dispersion: "C: liquid continuous, precipitate dispersed - assumed by Claude Code (2026-10-05), confirmed by Laura Fadler and Meng Kong (2026-10-07); the air core continuous (Laura Fadler, 2026-10-06)"
   - name: Outlet_Stream
     content_of: k1_reactor_001_outlet_tip
@@ -332,11 +332,11 @@ materials:
     to_phase: {Outlet_Solid_Phase: Outlet_Solid_Phase, Outlet_Liquid_Phase: Outlet_Liquid_Phase, Outlet_Gas_Phase: Outlet_Gas_Phase}
     to_opens_into: {Outlet_Solid_Phase: Product_Solid_Phase, Outlet_Liquid_Phase: Product_Liquid_Phase, Outlet_Gas_Phase: Product_Gas_Phase}
     source:
-      to_opens_into: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
-      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
-      from_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07)"
+      to_opens_into: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
+      to_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
+      from_phase: "C: phases joined by their kind - liquid to liquid, gas to gas, solid to solid; the suction tubes draw from the liquid, the undissolved hydrate stays in the bottle (Laura Fadler 2026-10-06; answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
       crossing_phases: "C: in the contact zone, the mixing zone and the outlet tip the phases flow on together, the air core continuous (Laura Fadler, 2026-10-06)"
-      structure: "C: crystalline - assumed by Claude Code (2026-10-05); not known (Laura Fadler and Meng Kong, 2026-10-07), so kept as an assumption"
+      structure: "C: crystalline - assumed by Claude Code (2026-10-05); not known (Laura Fadler and Meng Kong, 2026-10-07), so kept as an assumption, confirmed by Laura Fadler on 29.11.2026"
   - name: Product_Suspension
     content_of: beaker_1L_01
     phases:
@@ -344,18 +344,18 @@ materials:
       - {name: Product_Solid_Phase, state: solid, species: [Nickel hexacyanoferrate(II), Nickel manganese hexacyanoferrate(II)], dispersion: dispersed, structure: crystalline}
       - name: Product_Gas_Phase
         state: gaseous
-        species: [Nitrogen, Oxygen]           # ASSUMPTION (2026-10-07): lab air above the open beaker, as in the bottles
+        species: [Nitrogen, Oxygen]           # ASSUMPTION (2026-10-07): lab air above the open beaker, as in the bottles - confirmed by Laura Fadler on 29.11.2026
         dispersion: continuous
     source:
-      species: "C: the product suspension is collected in the beaker (Laura Fadler, 2026-10-05); unreacted ions assumed by Claude Code (2026-10-07); the open beaker has air above the suspension, its own gas phase (Laura Fadler, 2026-10-07), composed like the lab air - assumed by Claude Code (2026-10-07), confirmed by Laura Fadler and Meng Kong (2026-10-07)"
-      structure: "C: crystalline - assumed by Claude Code (2026-10-05); not known (Laura Fadler and Meng Kong, 2026-10-07), so kept as an assumption"
+      species: "C: the product suspension is collected in the beaker (Laura Fadler, 2026-10-05); unreacted ions assumed by Claude Code (2026-10-07), confirmed by Laura Fadler on 29.11.2026; the open beaker has air above the suspension, its own gas phase (Laura Fadler, 2026-10-07), composed like the lab air - assumed by Claude Code (2026-10-07), confirmed by Laura Fadler and Meng Kong (2026-10-07)"
+      structure: "C: crystalline - assumed by Claude Code (2026-10-05); not known (Laura Fadler and Meng Kong, 2026-10-07), so kept as an assumption, confirmed by Laura Fadler on 29.11.2026"
   # --- priming and rinsing water in beaker no. 2 (open, air above it) ---
   - name: Priming_Water
     content_of: beaker_1L_02
     phases:
       - {name: Priming_Water_Phase, state: liquid, species: [Water], dispersion: continuous, solvents: [Water]}
       - {name: Beaker_2_Gas_Phase, state: gaseous, species: [Nitrogen, Oxygen], dispersion: continuous}
-    source: "C: the tubes are put into a beaker of water for priming and rinsing (Laura Fadler, 2026-10-07); the air above the open beaker like the lab air - assumed by Claude Code"
+    source: "C: the tubes are put into a beaker of water for priming and rinsing (Laura Fadler, 2026-10-07); the air above the open beaker like the lab air - assumed by Claude Code, confirmed by Laura Fadler on 29.11.2026"
   # --- the sample: held under the outlet tip in a falcon tube ---
   - name: Sample
     content_of: falcon_tube_50mL
@@ -364,7 +364,7 @@ materials:
       - {name: Sample_Liquid_Phase, state: liquid, species: [Water, Potassium ion, Ferrocyanide ion, Nickel(II) ion, Manganese(II) ion, Chloride ion, Nitrate ion], dispersion: continuous, solvents: [Water]}
       - {name: Sample_Solid_Phase, state: solid, species: [Nickel hexacyanoferrate(II), Nickel manganese hexacyanoferrate(II)], dispersion: dispersed, structure: crystalline}
       - {name: Sample_Gas_Phase, state: gaseous, species: [Nitrogen, Oxygen], dispersion: continuous}
-    source: "C: one sample per experiment, taken in a falcon tube held under the outlet tip near the end of the run (Laura Fadler, 2026-10-07); its phases those of the outlet stream - assumed by Claude Code"
+    source: "C: one sample per experiment, taken in a falcon tube held under the outlet tip near the end of the run (Laura Fadler, 2026-10-07); its phases those of the outlet stream - assumed by Claude Code, confirmed by Laura Fadler on 29.11.2026"
 
 # The feed bottles are filled from the stock solutions at the start of each experiment (Chuyue Li; in experiment 2
 # the nickel(II) and the manganese(II) nitrate solution are mixed in bottle no. 2).
@@ -379,7 +379,7 @@ uncontained_streams:
       from: "C: the ferrocyanide stock solution is poured into bottle no. 1 (Laura Fadler and Meng Kong, 2026-10-07)"
       to: "C: the ferrocyanide stock solution is poured into bottle no. 1 (Laura Fadler and Meng Kong, 2026-10-07)"
       phases: "C: the ferrocyanide stock solution is poured into bottle no. 1 (Laura Fadler and Meng Kong, 2026-10-07)"
-      to_phase: "C: phases joined by their kind - the suction tubes draw from the liquid (Laura Fadler 2026-10-06), the poured solution goes into the liquid of the bottle (answered by Claude Code 2026-10-07)"
+      to_phase: "C: phases joined by their kind - the suction tubes draw from the liquid (Laura Fadler 2026-10-06), the poured solution goes into the liquid of the bottle (answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
   - name: Nickel_Pour
     from: stock_solution_nickel_chloride_01_opening
     to: glass_bottle_500mL_02
@@ -390,7 +390,7 @@ uncontained_streams:
       from: "C: the nickel(II) chloride stock solution is poured into bottle no. 2 (Laura Fadler and Meng Kong, 2026-10-07)"
       to: "C: the nickel(II) chloride stock solution is poured into bottle no. 2 (Laura Fadler and Meng Kong, 2026-10-07)"
       phases: "C: the nickel(II) chloride stock solution is poured into bottle no. 2 (Laura Fadler and Meng Kong, 2026-10-07)"
-      to_phase: "C: phases joined by their kind - the suction tubes draw from the liquid (Laura Fadler 2026-10-06), the poured solution goes into the liquid of the bottle (answered by Claude Code 2026-10-07)"
+      to_phase: "C: phases joined by their kind - the suction tubes draw from the liquid (Laura Fadler 2026-10-06), the poured solution goes into the liquid of the bottle (answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
   - name: Manganese_Pour
     from: stock_solution_manganese_nitrate_01_opening
     to: glass_bottle_500mL_02
@@ -401,7 +401,7 @@ uncontained_streams:
       from: "C: the manganese(II) nitrate stock solution is poured into bottle no. 2 and mixed there with the nickel one, only in experiment 2 (Laura Fadler and Meng Kong, 2026-10-07) (manganese(II) nitrate instead of the chloride: Laura Fadler and Meng Kong, 2026-10-08)"
       to: "C: the manganese(II) nitrate stock solution is poured into bottle no. 2 and mixed there with the nickel one, only in experiment 2 (Laura Fadler and Meng Kong, 2026-10-07) (manganese(II) nitrate instead of the chloride: Laura Fadler and Meng Kong, 2026-10-08)"
       phases: "C: the manganese(II) nitrate stock solution is poured into bottle no. 2 and mixed there with the nickel one, only in experiment 2 (Laura Fadler and Meng Kong, 2026-10-07) (manganese(II) nitrate instead of the chloride: Laura Fadler and Meng Kong, 2026-10-08)"
-      to_phase: "C: phases joined by their kind - the suction tubes draw from the liquid (Laura Fadler 2026-10-06), the poured solution goes into the liquid of the bottle (answered by Claude Code 2026-10-07)"
+      to_phase: "C: phases joined by their kind - the suction tubes draw from the liquid (Laura Fadler 2026-10-06), the poured solution goes into the liquid of the bottle (answered by Claude Code 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
   # Priming and rinsing: beaker no. 2 filled from the water line; the suction tubes draw from it; after
   # experiment 2 from the dilute sulfuric acid. Sampling: the outlet tip drips into the falcon tube.
   - name: Priming_Water_Fill
@@ -414,7 +414,7 @@ uncontained_streams:
       from: "C: beaker no. 2 filled with deionised water from the line of Lab 208 (Laura Fadler, 2026-10-07)"
       to: "C: beaker no. 2 filled with deionised water from the line of Lab 208 (Laura Fadler, 2026-10-07)"
       phases: "C: beaker no. 2 filled with deionised water from the line of Lab 208 (Laura Fadler, 2026-10-07)"
-      to_phase: "C: phases joined by their kind - liquid to liquid, solid to solid (Laura Fadler, 2026-10-07; answered by Claude Code)"
+      to_phase: "C: phases joined by their kind - liquid to liquid, solid to solid (Laura Fadler, 2026-10-07; answered by Claude Code), confirmed by Laura Fadler on 29.11.2026"
   - name: Priming_Water_A
     from: beaker_1L_02_opening
     to: k1_tube_A_suction_inlet
@@ -425,7 +425,7 @@ uncontained_streams:
       from: "C: suction tube A put into the beaker of water for priming and rinsing (Laura Fadler, 2026-10-07)"
       to: "C: suction tube A put into the beaker of water for priming and rinsing (Laura Fadler, 2026-10-07)"
       phases: "C: suction tube A put into the beaker of water for priming and rinsing (Laura Fadler, 2026-10-07)"
-      from_phase: "C: phases joined by their kind - liquid to liquid, solid to solid (Laura Fadler, 2026-10-07; answered by Claude Code)"
+      from_phase: "C: phases joined by their kind - liquid to liquid, solid to solid (Laura Fadler, 2026-10-07; answered by Claude Code), confirmed by Laura Fadler on 29.11.2026"
   - name: Priming_Water_B
     from: beaker_1L_02_opening
     to: k1_tube_B_suction_inlet
@@ -436,7 +436,7 @@ uncontained_streams:
       from: "C: suction tube B put into the beaker of water for priming and rinsing (Laura Fadler, 2026-10-07)"
       to: "C: suction tube B put into the beaker of water for priming and rinsing (Laura Fadler, 2026-10-07)"
       phases: "C: suction tube B put into the beaker of water for priming and rinsing (Laura Fadler, 2026-10-07)"
-      from_phase: "C: phases joined by their kind - liquid to liquid, solid to solid (Laura Fadler, 2026-10-07; answered by Claude Code)"
+      from_phase: "C: phases joined by their kind - liquid to liquid, solid to solid (Laura Fadler, 2026-10-07; answered by Claude Code), confirmed by Laura Fadler on 29.11.2026"
   - name: Acid_Rinse_A
     from: bottle_sulfuric_acid_dilute_01_opening
     to: k1_tube_A_suction_inlet
@@ -459,8 +459,8 @@ uncontained_streams:
     from_phase: {Sample_Draw_Solid_Phase: Outlet_Solid_Phase, Sample_Draw_Liquid_Phase: Outlet_Liquid_Phase}
     to_phase: {Sample_Draw_Solid_Phase: Sample_Solid_Phase, Sample_Draw_Liquid_Phase: Sample_Liquid_Phase}
     source:
-      to_phase: "C: phases joined by their kind - liquid to liquid, solid to solid (Laura Fadler, 2026-10-07; answered by Claude Code)"
-      from_phase: "C: phases joined by their kind - liquid to liquid, solid to solid (Laura Fadler, 2026-10-07; answered by Claude Code)"
+      to_phase: "C: phases joined by their kind - liquid to liquid, solid to solid (Laura Fadler, 2026-10-07; answered by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      from_phase: "C: phases joined by their kind - liquid to liquid, solid to solid (Laura Fadler, 2026-10-07; answered by Claude Code), confirmed by Laura Fadler on 29.11.2026"
       from: "C: the suspension dripping from the outlet tip into the falcon tube held under it (Laura Fadler, 2026-10-07)"
       to: "C: the suspension dripping from the outlet tip into the falcon tube held under it (Laura Fadler, 2026-10-07)"
       phases: "C: the suspension dripping from the outlet tip into the falcon tube held under it (Laura Fadler, 2026-10-07)"
@@ -479,7 +479,7 @@ uncontained_streams:
       to: "C: beaker no. 1 emptied into the waste after experiment 2 - the waste itself is not described (Meng Kong, given by Laura Fadler, 2026-10-08)"
       phases: "C: the suspension in the beaker, liquid and precipitate (Meng Kong, given by Laura Fadler, 2026-10-08)"
       crossing_phases: "C: the suspension in the beaker, liquid and precipitate (Meng Kong, given by Laura Fadler, 2026-10-08)"
-      from_phase: "C: phases joined by their kind - liquid to liquid, solid to solid (answered by Claude Code, 2026-10-08)"
+      from_phase: "C: phases joined by their kind - liquid to liquid, solid to solid (answered by Claude Code, 2026-10-08), confirmed by Laura Fadler on 29.11.2026"
   # The caps (08.10.2026): while the pump draws off the solution, room air flows in through the open vent port of
   # the cap and fills the headspace - the vent port of each cap opens into its bottle (Device Library).
   - name: Vent_Air_1
@@ -511,12 +511,12 @@ reactions:                                     # fixed reactions by their ID - n
   - name: PBA_Ferrocyanide_Ni                  # experiment 1: 2 Ni2+ + [Fe(CN)6]4- > Ni2[Fe(CN)6]
     in_phase: Mixing_Zone_Liquid_Phase
     source:
-      name: "C: potassium ferrocyanide with nickel(II) chloride in experiment 1 (Laura Fadler, 2026-10-05); net-ionic since 2026-10-06; reaction made from its template by Claude Code"
+      name: "C: potassium ferrocyanide with nickel(II) chloride in experiment 1 (Laura Fadler, 2026-10-05); net-ionic since 2026-10-06; reaction made from its template by Claude Code, confirmed by Laura Fadler on 29.11.2026"
       in_phase: "C: the reaction takes place in the liquid of the mixing zone in T3, not in the beaker (Laura Fadler, 2026-10-05)"
   - name: PBA_Ferrocyanide_Mn_Ni               # experiment 2: Mn2+ + Ni2+ + [Fe(CN)6]4- > MnNi[Fe(CN)6]
     in_phase: Mixing_Zone_Liquid_Phase
     source:
-      name: "C: potassium ferrocyanide with nickel(II) chloride and manganese(II) nitrate in experiment 2 (Laura Fadler, 2026-10-05); net-ionic since 2026-10-06; reaction made from its template by Claude Code (manganese(II) nitrate instead of the chloride: Laura Fadler and Meng Kong, 2026-10-08)"
+      name: "C: potassium ferrocyanide with nickel(II) chloride and manganese(II) nitrate in experiment 2 (Laura Fadler, 2026-10-05); net-ionic since 2026-10-06; reaction made from its template by Claude Code (manganese(II) nitrate instead of the chloride: Laura Fadler and Meng Kong, 2026-10-08), confirmed by Laura Fadler on 29.11.2026"
       in_phase: "C: the reaction takes place in the liquid of the mixing zone in T3, not in the beaker (Laura Fadler, 2026-10-05)"
 
 species_per_experiment:
@@ -534,7 +534,8 @@ device_settings:
 
 tasks:
   # ASSUMPTION (2026-10-07): the procedure below is the least the run needs - the real one is Meng Kong's
-  # ("Meng fragen", D).
+  # ("Meng fragen", D). - confirmed by Laura Fadler on 29.11.2026; meanwhile 22 of the 24 tasks carry sources of Laura Fadler, 11 of them
+  # also of Meng Kong (2026-10-07, -08 and -14); Running the K1 reactor and Planning the series have the general one.
   - name: Filling the feed bottles
     type: transfer
     part_of: Preparation
@@ -630,7 +631,7 @@ tasks:
     performers: [Laura Fadler]
     description: The table of each run log written alone, with its header in the first row (generator/interfaces/instruments/k1_start_run_tables.py); the log of experiment 2 holds two runs - one table per run (Laura Fadler and Meng Kong, 2026-10-08).
     source:
-      performers: "C: done by Claude Code for Laura Fadler (2026-10-07)"
+      performers: "C: done by Claude Code for Laura Fadler (2026-10-07), confirmed by Laura Fadler on 29.11.2026"
   - name: Rinsing the K1 system
     type: operation
     part_of: Work-up
@@ -681,7 +682,7 @@ tasks:
     time_source_detail: the time the K1 control software saved the run log (file modification time, BST)
     description: The end of a run is taken from the time its log was saved, 14:27:25 for experiment 1; the log of experiment 2 holds two runs and was saved at 15:08:21, at the end of the second.
     source:
-      performers: "C: read by Claude Code for Laura Fadler from the files of Meng Kong (2026-10-07)"
+      performers: "C: read by Claude Code for Laura Fadler from the files of Meng Kong (2026-10-07), confirmed by Laura Fadler on 29.11.2026"
       time_source: "C: file modification times of K1-Li-Data/0410 (2026-10-07)"
   - name: Calculating the times
     type: calculation
@@ -1489,7 +1490,7 @@ files:                                         # every file of the series and th
     source:
       experiment: "C: the run log the K1 control software saved (Meng Kong's files, K1-Li-Data/0410; Laura Fadler, 2026-10-07)"
       from: "C: the run log the K1 control software saved (Meng Kong's files, K1-Li-Data/0410; Laura Fadler, 2026-10-07)"
-      reference_column: "C: the run log the K1 control software saved (Meng Kong's files, K1-Li-Data/0410; Laura Fadler, 2026-10-07)"
+      reference_column: "C: column A of the log - its first cells hold the run data (reaction ID, operator, reagents), below them the elapsed reaction time in seconds; the clean table is the run table next to it (Laura Fadler, 2026-10-07). The header 'Reaction ID:' heads key-value lines above the table, so this column is no reference axis. Kept, since the generator takes every file whose first line contains no numbers as a table (rule 4a.1); to be changed once the generator can tell such files apart (Laura Fadler, 29.11.2026)"
       creator: "C: the K1 control software saved the log of the run Chuyue Li operated (operator cl2114 in the log)"
   - name: ferro+ni2+_run_table.csv
     experiment: 1
@@ -1500,7 +1501,7 @@ files:                                         # every file of the series and th
       experiment: "C: the table of ferro+ni2+.csv alone (generator/interfaces/instruments/k1_start_run_tables.py; Laura Fadler, 2026-10-07)"
       from: "C: the table of ferro+ni2+.csv alone (generator/interfaces/instruments/k1_start_run_tables.py; Laura Fadler, 2026-10-07)"
       reference_column: "C: the table of ferro+ni2+.csv alone (generator/interfaces/instruments/k1_start_run_tables.py; Laura Fadler, 2026-10-07)"
-      creator: "C: the run table was written by Claude Code for Laura Fadler (generator/interfaces/instruments/k1_start_run_tables.py, 2026-10-07)"
+      creator: "C: the run table was written by Claude Code for Laura Fadler (generator/interfaces/instruments/k1_start_run_tables.py, 2026-10-07), confirmed by Laura Fadler on 29.11.2026"
   - name: ferro-ni2-mn2.csv
     experiment: 2
     from: Logging the run
@@ -1509,7 +1510,7 @@ files:                                         # every file of the series and th
     source:
       experiment: "C: the run log the K1 control software saved (Meng Kong's files, K1-Li-Data/0410; Laura Fadler, 2026-10-07)"
       from: "C: the run log the K1 control software saved (Meng Kong's files, K1-Li-Data/0410; Laura Fadler, 2026-10-07)"
-      reference_column: "C: the run log the K1 control software saved (Meng Kong's files, K1-Li-Data/0410; Laura Fadler, 2026-10-07)"
+      reference_column: "C: column A of the log - its first cells hold the run data (reaction ID, operator, reagents), below them the elapsed reaction time in seconds; the clean table is the run table next to it (Laura Fadler, 2026-10-07). The header 'Reaction ID:' heads key-value lines above the table, so this column is no reference axis. Kept, since the generator takes every file whose first line contains no numbers as a table (rule 4a.1); to be changed once the generator can tell such files apart (Laura Fadler, 29.11.2026)"
       creator: "C: the K1 control software saved the log of the run Chuyue Li operated (operator cl2114 in the log)"
   - name: ferro-ni2-mn2_run1_table.csv
     experiment: 2
@@ -1520,7 +1521,7 @@ files:                                         # every file of the series and th
       experiment: "C: the table of the first run of ferro-ni2-mn2.csv alone (generator/interfaces/instruments/k1_start_run_tables.py; Laura Fadler and Meng Kong, 2026-10-08)"
       from: "C: the table of the first run of ferro-ni2-mn2.csv alone (generator/interfaces/instruments/k1_start_run_tables.py; Laura Fadler and Meng Kong, 2026-10-08)"
       reference_column: "C: the table of the first run of ferro-ni2-mn2.csv alone (generator/interfaces/instruments/k1_start_run_tables.py; Laura Fadler and Meng Kong, 2026-10-08)"
-      creator: "C: the run table was written by Claude Code for Laura Fadler (generator/interfaces/instruments/k1_start_run_tables.py, 2026-10-08)"
+      creator: "C: the run table was written by Claude Code for Laura Fadler (generator/interfaces/instruments/k1_start_run_tables.py, 2026-10-08), confirmed by Laura Fadler on 29.11.2026"
   - name: ferro-ni2-mn2_run2_table.csv
     experiment: 2
     from: Extracting the run table
@@ -1530,7 +1531,7 @@ files:                                         # every file of the series and th
       experiment: "C: the table of the second run of ferro-ni2-mn2.csv alone (generator/interfaces/instruments/k1_start_run_tables.py; Laura Fadler and Meng Kong, 2026-10-08)"
       from: "C: the table of the second run of ferro-ni2-mn2.csv alone (generator/interfaces/instruments/k1_start_run_tables.py; Laura Fadler and Meng Kong, 2026-10-08)"
       reference_column: "C: the table of the second run of ferro-ni2-mn2.csv alone (generator/interfaces/instruments/k1_start_run_tables.py; Laura Fadler and Meng Kong, 2026-10-08)"
-      creator: "C: the run table was written by Claude Code for Laura Fadler (generator/interfaces/instruments/k1_start_run_tables.py, 2026-10-08)"
+      creator: "C: the run table was written by Claude Code for Laura Fadler (generator/interfaces/instruments/k1_start_run_tables.py, 2026-10-08), confirmed by Laura Fadler on 29.11.2026"
 
 open:                                          # open questions of the exploratory run (open_questions.py --write-sheet):
                                                # fill in answer - left empty = still open, '' = none on purpose
@@ -1538,36 +1539,36 @@ open:                                          # open questions of the explorato
     about: materials (or uncontained_streams) / L208_compressed_air_supply_Content / phases / L208_compressed_air_supply_Content_Phase
     question: Which further chemical species does GasPhase "Compressed air (gas) SeriesSpecific" (already includes Nitrogen, Oxygen) contain? Their names as in the chemical entity library, separated by ';' (leave empty if none)
     answer: ''
-    source: 'C: no further species - the content as entered in the library or the sheet (Claude Code, 2026-10-07)'
+    source: 'C: no further species - the content as entered in the library or the sheet (Claude Code, 2026-10-07), confirmed by Laura Fadler on 29.11.2026'
   - key: series:1/task:planning/quantities_with_evidence
     about: tasks / Planning the series
     several: true
     question: For which quantities of Planning the series is there direct measurement or observation evidence that holds for the whole series?
     options: [start_time, end_time, duration]
     answer: ''
-    source: 'C: no record of when the series was planned - Claude Code (2026-10-07)'
+    source: 'C: no record of when the series was planned - Claude Code (2026-10-07), confirmed by Laura Fadler on 29.11.2026'
   - key: series:1/task:planning/quantities_with_reference
     about: tasks / Planning the series
     several: true
     question: For which quantities of Planning the series is there a reference or external value that holds for the whole series?
     options: [start_time, end_time, duration]
     answer: ''
-    source: 'C: no record of when the series was planned - Claude Code (2026-10-07)'
+    source: 'C: no record of when the series was planned - Claude Code (2026-10-07), confirmed by Laura Fadler on 29.11.2026'
   - key: series:1/material:stock_solution_potassium_ferrocyanide_01_Content/phase:stock_solution_potassium_ferrocyanide_01_Content_Phase/species_names
     about: materials (or uncontained_streams) / stock_solution_potassium_ferrocyanide_01_Content / phases / stock_solution_potassium_ferrocyanide_01_Content_Phase
     question: Which further chemical species does LiquidPhase "Potassium ferrocyanide stock solution (liquid) SeriesSpecific" (already includes Water, Potassium ion, Ferrocyanide ion) contain? Their names as in the chemical entity library, separated by ';' (leave empty if none)
     answer: ''
-    source: 'C: no further species - the content as entered in the library (Claude Code, 2026-10-07)'
+    source: 'C: no further species - the content as entered in the library (Claude Code, 2026-10-07), confirmed by Laura Fadler on 29.11.2026'
   - key: series:1/material:stock_solution_nickel_chloride_01_Content/phase:stock_solution_nickel_chloride_01_Content_Phase/species_names
     about: materials (or uncontained_streams) / stock_solution_nickel_chloride_01_Content / phases / stock_solution_nickel_chloride_01_Content_Phase
     question: Which further chemical species does LiquidPhase "Nickel(II) chloride stock solution 0.01 M (NiCl2.6H2O 0.01M Li) (liquid) SeriesSpecific" (already includes Water, Nickel(II) ion, Chloride ion) contain? Their names as in the chemical entity library, separated by ';' (leave empty if none)
     answer: ''
-    source: 'C: no further species - the content as entered in the library (Claude Code, 2026-10-07)'
+    source: 'C: no further species - the content as entered in the library (Claude Code, 2026-10-07), confirmed by Laura Fadler on 29.11.2026'
   - key: series:1/material:stock_solution_manganese_nitrate_01_Content/phase:stock_solution_manganese_nitrate_01_Content_Phase/species_names
     about: materials (or uncontained_streams) / stock_solution_manganese_nitrate_01_Content / phases / stock_solution_manganese_nitrate_01_Content_Phase
     question: Which further chemical species does LiquidPhase "Manganese(II) nitrate stock solution (liquid) SeriesSpecific" (already includes Water, Manganese(II) ion, Nitrate ion) contain? Their names as in the chemical entity library, separated by ';' (leave empty if none)
     answer: ''
-    source: 'C: no further species - the content as entered in the library (Claude Code, 2026-10-07)'
+    source: 'C: no further species - the content as entered in the library (Claude Code, 2026-10-07), confirmed by Laura Fadler on 29.11.2026'
   - key: series:1/cross_material_pairs
     about: series / setup
     several: true
@@ -1678,12 +1679,12 @@ open:                                          # open questions of the explorato
     about: files / ferroni2.csv
     question: Which column is the reference column (usually time)?
     answer: 'Reaction ID:'
-    source: 'C: column A of the log - its first cells hold the run data (reaction ID, operator, reagents), below them the elapsed reaction time in seconds; the clean table is the run table next to it (Laura Fadler, 2026-10-07)'
+    source: "C: column A of the log - its first cells hold the run data (reaction ID, operator, reagents), below them the elapsed reaction time in seconds; the clean table is the run table next to it (Laura Fadler, 2026-10-07). The header 'Reaction ID:' heads key-value lines above the table, so this column is no reference axis. Kept, since the generator takes every file whose first line contains no numbers as a table (rule 4a.1); to be changed once the generator can tell such files apart (Laura Fadler, 29.11.2026)"
   - key: series:1/experiment:2/media_object:ferro-ni2-mn2.csv/reference_column_header
     about: files / ferro-ni2-mn2.csv
     question: Which column is the reference column (usually time)?
     answer: 'Reaction ID:'
-    source: 'C: column A of the log - its first cells hold the run data (reaction ID, operator, reagents), below them the elapsed reaction time in seconds; the clean table is the run table next to it (Laura Fadler, 2026-10-07)'
+    source: "C: column A of the log - its first cells hold the run data (reaction ID, operator, reagents), below them the elapsed reaction time in seconds; the clean table is the run table next to it (Laura Fadler, 2026-10-07). The header 'Reaction ID:' heads key-value lines above the table, so this column is no reference axis. Kept, since the generator takes every file whose first line contains no numbers as a table (rule 4a.1); to be changed once the generator can tell such files apart (Laura Fadler, 29.11.2026)"
   - key: series:1/experiment:1/task:for-Task_Running_the_K1_reactor_Duration_Evidence_1_ExperimentSpecific/equipment
     about: tasks / Logging the run (experiment 1)
     question: Which pieces of equipment/devices did Logging the run use?
@@ -1693,39 +1694,39 @@ open:                                          # open questions of the explorato
     about: materials (or uncontained_streams) / L208_DI_water_supply_Content / phases / L208_DI_water_supply_Content_Phase
     question: Which further chemical species does LiquidPhase "Deionised water (liquid) SeriesSpecific" (already includes Water) contain? Their names as in the chemical entity library, separated by ';' (leave empty if none)
     answer: ''
-    source: 'C: no further species - the content as entered in the library (Claude Code, 2026-10-07)'
+    source: 'C: no further species - the content as entered in the library (Claude Code, 2026-10-07), confirmed by Laura Fadler on 29.11.2026'
   - key: series:1/material:bottle_sulfuric_acid_dilute_01_Content/phase:bottle_sulfuric_acid_dilute_01_Content_Phase/species_names
     about: materials (or uncontained_streams) / bottle_sulfuric_acid_dilute_01_Content / phases / bottle_sulfuric_acid_dilute_01_Content_Phase
     question: Which further chemical species does LiquidPhase "Sulfuric acid, dilute (rinsing agent of the K1 Start) (liquid) SeriesSpecific" (already includes Sulfuric acid, Water) contain? Their names as in the chemical entity library, separated by ';' (leave empty if none)
     answer: ''
-    source: 'C: no further species - the content as entered in the library (Claude Code, 2026-10-07)'
+    source: 'C: no further species - the content as entered in the library (Claude Code, 2026-10-07), confirmed by Laura Fadler on 29.11.2026'
   - key: series:1/material:bottle_sulfuric_acid_dilute_01_Content/phase:bottle_sulfuric_acid_dilute_01_Content_Phase/same_solvent_across_experiments
     about: materials (or uncontained_streams) / bottle_sulfuric_acid_dilute_01_Content / phases / bottle_sulfuric_acid_dilute_01_Content_Phase
     question: Is the solvent of LiquidPhase "Sulfuric acid, dilute (rinsing agent of the K1 Start) (liquid) SeriesSpecific" the same in every experiment?
     options: ['Yes', 'No', Not known yet]
     answer: 'Yes'
-    source: 'C: water is the solvent of the dilute acid (Claude Code, 2026-10-07)'
+    source: 'C: water is the solvent of the dilute acid (Claude Code, 2026-10-07), confirmed by Laura Fadler on 29.11.2026'
   - key: series:1/experiment:1/material:bottle_sulfuric_acid_dilute_01_Content/phase:bottle_sulfuric_acid_dilute_01_Content_Phase/solvents
     about: materials (or uncontained_streams) / bottle_sulfuric_acid_dilute_01_Content / phases / bottle_sulfuric_acid_dilute_01_Content_Phase (experiment 1)
     several: true
     question: Which species of LiquidPhase "Sulfuric acid, dilute (rinsing agent of the K1 Start) (liquid) ExperimentSpecific 1" act as its solvent? Several for a solvent mixture
     options: [Sulfuric acid, Water]
     answer: [Water]
-    source: 'C: water is the solvent of the dilute acid (Claude Code, 2026-10-07)'
+    source: 'C: water is the solvent of the dilute acid (Claude Code, 2026-10-07), confirmed by Laura Fadler on 29.11.2026'
   - key: series:1/experiment:2/material:bottle_sulfuric_acid_dilute_01_Content/phase:bottle_sulfuric_acid_dilute_01_Content_Phase/solvents
     about: materials (or uncontained_streams) / bottle_sulfuric_acid_dilute_01_Content / phases / bottle_sulfuric_acid_dilute_01_Content_Phase (experiment 2)
     several: true
     question: Which species of LiquidPhase "Sulfuric acid, dilute (rinsing agent of the K1 Start) (liquid) ExperimentSpecific 2" act as its solvent? Several for a solvent mixture
     options: [Sulfuric acid, Water]
     answer: [Water]
-    source: 'C: water is the solvent of the dilute acid (Claude Code, 2026-10-07)'
+    source: 'C: water is the solvent of the dilute acid (Claude Code, 2026-10-07), confirmed by Laura Fadler on 29.11.2026'
   - key: series:1/material:bottle_sulfuric_acid_dilute_01_Content/phase:bottle_sulfuric_acid_dilute_01_Content_Phase/solvents
     about: materials (or uncontained_streams) / bottle_sulfuric_acid_dilute_01_Content / phases / bottle_sulfuric_acid_dilute_01_Content_Phase
     several: true
     question: Which species of LiquidPhase "Sulfuric acid, dilute (rinsing agent of the K1 Start) (liquid) SeriesSpecific" act as its solvent? Several for a solvent mixture
     options: [Sulfuric acid, Water]
     answer: [Water]
-    source: 'C: water is the solvent of the dilute acid (Claude Code, 2026-10-07)'
+    source: 'C: water is the solvent of the dilute acid (Claude Code, 2026-10-07), confirmed by Laura Fadler on 29.11.2026'
   - key: series:1/experiment:2/task:Running_the_K1_reactor_a_second_time/task_type
     about: tasks / Running the K1 reactor a second time (experiment 2)
     question: What type of Task is this?
@@ -14931,11 +14932,11 @@ unknown:                                       # explicitly unknown (close_sheet
   - at: task:Assuming the manganese(II) concentration
     experiment: 1
     none: [start_time, end_time, duration]
-    source: 'C: not recorded when the assumption was made, like the other assumption tasks of the sheet (Claude Code for Laura Fadler, 2026-10-14)'
+    source: 'C: not recorded when the assumption was made, like the other assumption tasks of the sheet (Claude Code for Laura Fadler, 2026-10-14), confirmed by Laura Fadler on 29.11.2026'
   - at: task:Assuming the manganese(II) concentration
     experiment: 2
     none: [start_time, end_time, duration]
-    source: 'C: not recorded when the assumption was made, like the other assumption tasks of the sheet (Claude Code for Laura Fadler, 2026-10-14)'
+    source: 'C: not recorded when the assumption was made, like the other assumption tasks of the sheet (Claude Code for Laura Fadler, 2026-10-14), confirmed by Laura Fadler on 29.11.2026'
   - at: task:Calculating the times
     experiment: 2
     none: [start_time, end_time, duration, start_offset]

@@ -9,7 +9,7 @@ format: setup-sheet-v1
 # of its own says it more precisely: as one text for all its fields, or as a table per field
 # (name, type, equipment, state, species, ...).
 
-source: "D: setup sheet invented for the demonstration (suggested by Claude Code, 29.09.2026)"
+source: "D: setup sheet invented for the demonstration (suggested by Claude Code, 29.09.2026), confirmed by Laura Fadler on 29.11.2026"
 
 series:
   short_name: amidation_ai4green_ai4_001
@@ -42,7 +42,7 @@ none:                                          # what explicitly does NOT exist 
   source: "D: for the demonstration - nobody from the lab has said that nothing else is known"
   sources:
     reference_sources: "C: no document is known for these values (decided by Laura Fadler, 04.10.2026)"
-    emptied: "C: the containers are placeholders - that a task used one up is not known (Claude Code, 08.10.2026)"
+    emptied: "C: the containers are placeholders - that a task used one up is not known (Claude Code, 08.10.2026), confirmed by Laura Fadler on 29.11.2026"
 
 devices:                                       # library IDs (Device Library), all in Lab 109
   - flask_50mL_01                              # exemplar of round_bottom_flask_50mL
@@ -86,17 +86,17 @@ uncontained_streams:                           # one stream per substance added,
     phases:
       - {name: Benzoic_Acid_Phase, state: solid, species: [Benzoic acid], structure: crystalline, dispersion: continuous}
     source:
-      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code)"
+      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code), confirmed by Laura Fadler on 29.11.2026"
       dispersion: "D: for the demonstration"
       state: "E: ELN AI4Green AI4-001, substances[0].delivered_as 'Dense Solid'"
-      structure: "C: benzoic acid is a crystalline solid (suggested by Claude Code, 29.09.2026)"
+      structure: "C: benzoic acid is a crystalline solid (suggested by Claude Code, 29.09.2026), confirmed by Laura Fadler on 29.11.2026"
   - name: Ethylamine_Charge
     from: bottle_ethylamine_01_opening
     to: flask_50mL_01
     phases:
       - {name: Ethylamine_Phase, state: liquid, species: [Ethylamine], dispersion: continuous}
     source:
-      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code)"
+      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code), confirmed by Laura Fadler on 29.11.2026"
       dispersion: "D: for the demonstration"
       state: "E: ELN AI4Green AI4-001, substances[1].delivered_as 'Highly volatile liquid (b.p. < 70 degC)'"
   - name: Diisopropylamine_Charge
@@ -105,7 +105,7 @@ uncontained_streams:                           # one stream per substance added,
     phases:
       - {name: Diisopropylamine_Phase, state: liquid, species: [Diisopropylamine], dispersion: continuous}
     source:
-      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code)"
+      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code), confirmed by Laura Fadler on 29.11.2026"
       dispersion: "D: for the demonstration"
       state: "E: ELN AI4Green AI4-001, substances[2].delivered_as 'Volatile liquid (b.p. 70-130 degC)'"
   - name: HATU_Charge
@@ -114,17 +114,17 @@ uncontained_streams:                           # one stream per substance added,
     phases:
       - {name: HATU_Phase, state: solid, species: [HATU], structure: crystalline, dispersion: continuous}
     source:
-      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code)"
+      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code), confirmed by Laura Fadler on 29.11.2026"
       dispersion: "D: for the demonstration"
       state: "E: ELN AI4Green AI4-001, substances[3].delivered_as 'Dense Solid'"
-      structure: "C: HATU is a crystalline solid (suggested by Claude Code, 29.09.2026)"
+      structure: "C: HATU is a crystalline solid (suggested by Claude Code, 29.09.2026), confirmed by Laura Fadler on 29.11.2026"
   - name: DMF_Charge
     from: bottle_dmf_01_opening
     to: flask_50mL_01
     phases:
       - {name: DMF_Phase, state: liquid, species: ["N,N-Dimethylformamide"], dispersion: continuous}
     source:
-      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code)"
+      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code), confirmed by Laura Fadler on 29.11.2026"
       dispersion: "D: for the demonstration"
       state: "E: ELN AI4Green AI4-001, substances[4].delivered_as 'Non-volatile liquid (b.p. > 130 degC)'"
 
@@ -162,7 +162,7 @@ tasks:                                         # procedure after the text of the
       AI4Green calculates the yield from the mass of the isolated product and its theoretical mass
       (from the amount of the limiting reactant, benzoic acid, 0.82 mmol): Y = 100 mg / 122.17 mg = 81.86 %.
     source:
-      name: "C: named after what the task does (suggested by Claude Code, 30.09.2026)"
+      name: "C: named after what the task does (suggested by Claude Code, 30.09.2026), confirmed by Laura Fadler on 29.11.2026"
       determines: "C: AI4Green calculates the yield (confirmed by Laura Fadler on 30.09.2026)"
       description: "E: ELN AI4Green AI4-001, substances[5].mass, .theoretical_mass, results[0]"
       inputs: "E: ELN AI4Green AI4-001, the product mass and the amount of the limiting reactant"
@@ -178,7 +178,7 @@ tasks:                                         # procedure after the text of the
       86 %. The conversion follows from the unreacted limiting reactant, 5 mg of 100 mg benzoic acid:
       X = 95 %. It is not in the crate, because the record names no substance it refers to.
     source:
-      name: "C: named after what the task does (suggested by Claude Code, 30.09.2026)"
+      name: "C: named after what the task does (suggested by Claude Code, 30.09.2026), confirmed by Laura Fadler on 29.11.2026"
       determines: "C: the selectivity is yield / conversion (suggested by Claude Code, confirmed by Laura Fadler on 30.09.2026)"
       description: "E: ELN AI4Green AI4-001, results[0], results[1], results[2], substances[5].unreacted_limiting_reactant_mass"
       inputs: "C: the yield; the conversion is not in the crate (suggested by Claude Code, confirmed by Laura Fadler on 30.09.2026)"
@@ -196,7 +196,7 @@ tasks:                                         # procedure after the text of the
       devices is ordered by this time.
     performers: [Laura Fadler]
     source:
-      name: "C: named after what the task does (suggested by Claude Code, 01.10.2026); 'times' as in the hydrogenation (Laura Fadler, 02.10.2026)"
+      name: "C: named after what the task does (suggested by Claude Code, 01.10.2026); 'times' as in the hydrogenation (Laura Fadler, 02.10.2026), confirmed by Laura Fadler on 29.11.2026"
       determines: "C: assumed - the record has no experiment date; on the day of the record, before the first note (15:08) and the entry (15:56) of 18.07.2024 (suggested by Claude Code, accepted by Laura Fadler on 01.10.2026)"
       description: "E: ELN AI4Green AI4-001, entry_created, notes[0].time, experiment_date (empty)"
       performers: "C: the person who builds the crate makes its assumptions (Laura Fadler, 01.10.2026)"
@@ -328,8 +328,8 @@ files:                                         # the ELN export as a file of the
     from: Planning the series
     creator: ''
     source:
-      from: "C: assumed - the record the export holds was written in the planning of the series; that the export comes from a task is decided by Laura Fadler (08.10.2026, rule 4a.2: every file has a generating task), which one is assumed by Claude Code"
-      creator: "C: who exported the ELN record is not known (Claude Code, 04.10.2026)"
+      from: "C: assumed - the record the export holds was written in the planning of the series; that the export comes from a task is decided by Laura Fadler (08.10.2026, rule 4a.2: every file has a generating task), which one is assumed by Claude Code, confirmed by Laura Fadler on 29.11.2026"
+      creator: "C: who exported the ELN record is not known (Claude Code, 04.10.2026), confirmed by Laura Fadler on 29.11.2026"
 
 values:                                        # values: pre-filled from the ELN (prefill_sheet.py) and by hand;
                                                # kind (measured, planned ...) is set by a person

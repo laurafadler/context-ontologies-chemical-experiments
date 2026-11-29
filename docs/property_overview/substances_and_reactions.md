@@ -273,7 +273,7 @@ subclass of [cpo:Reaction](#cporeaction) – shows only its additions; the rows 
 <a id="cporeactionmechanism"></a>
 ### cpo:ReactionMechanism
 
-> The set of elementary reactions that together explain an overall stoichiometric reaction.
+> The set of elementary reactions that together explain an overall stoichiometric reaction; lumped reactions have no mechanism in the CPO so far.
 
 | Property | Template (0) | Fixed (12) | Series (6) | Experiment (12) |
 |---|---|---|---|---|

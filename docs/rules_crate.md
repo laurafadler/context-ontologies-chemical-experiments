@@ -1484,7 +1484,10 @@ the number conducted reaches the planned number, the series is completed and arc
 
 7a.6 **The answer file belongs to its crate:** `projects/<identifier>/answers.txt`
 (`path_definitions.answer_file_path`). `generator/workflow/isolated_run.py` and
-`generator/workflow/check_library_references.py` take the file of the only open crate when none is given.
+`generator/workflow/check_library_references.py` take the file of the only open crate when none is given - which
+works only while exactly one crate is open. Since 07.10.2026 two are (`hydrogenation_rdy_2026_09`, `pba_synthesis`):
+the tools then stop with the list of open crates, so give the answer file (`--answers projects/<identifier>/answers.txt`)
+or the crate path (`run_shacl.py --crate ...`).
 
 7a.7 **Renaming means building anew** (not an alias): `python
 generator/workflow/rename_crate.py OLD NEW` writes the answer file under the new name, replaces every

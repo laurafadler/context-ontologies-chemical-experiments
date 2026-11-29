@@ -32,3 +32,9 @@ projects/*/input/
 # The overviews a run writes into the data folders are generated (a copy stands in the
 # crate under file_metadata/).
 projects/*/input/**/*_collected_file_metadata.xlsx
+
+# Exception: the lab files of the hydrogenation case study (masked data, no real substances).
+!projects/hydrogenation_rdy_2026_09/input/
+
+# Exception: the Chemotion export of the RCF series, published with permission of Congjian Lin.
+!projects/chemotion_example/input/

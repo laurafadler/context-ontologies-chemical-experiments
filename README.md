@@ -37,16 +37,17 @@ where a value comes from.
 
 ## Example series
 
-| Folder | What it is | Included |
-|---|---|---|
-| `projects/amidation_ai4green_ai4_001/` | amide coupling from the public AI4Green example export of the ELN Consortium | everything: input, setup sheet, answer file, curation files, crate, reports |
-| `projects/fdca_cl2_elabftw_7849/` | chlorination of 2,5-furandicarboxylic acid to FDCA-Cl2, from an eLabFTW record (RWTH Aachen); only the two steps ticked as finished in the record | everything: input, setup sheet, answer file, curation files, crate, reports |
-| `projects/fdca_cl2_elabftw_7849_all_steps/` | the same record, with all six steps of the procedure assumed done as written | everything: input, setup sheet, answer file, curation files, crate, reports |
-| `projects/pba_synthesis/` | synthesis of Prussian blue analogues by co-precipitation in an annular flow reactor (Accelerated Materials), two experiments, lab files only (no ELN) | everything: input, setup sheet, answer file, curation files, crate, reports |
-| `projects/hydrogenation_rdy_2026_09/` | batch hydrogenation of adiponitrile over platinum, two experiments, lab files only (no ELN) | the crate and its reports; the input files are not included yet |
+Each series folder holds everything the crate was built from and with: the input files, the setup
+sheet, the answer file, the curation files, the crate itself and its reports.
 
-The thesis uses further example series. Their data belong to other people and are not part of this
-repository yet.
+| Folder | What it is |
+|---|---|
+| `projects/amidation_ai4green_ai4_001/` | amide coupling from the public AI4Green example export of the ELN Consortium |
+| `projects/fdca_cl2_elabftw_7849/` | chlorination of 2,5-furandicarboxylic acid to FDCA-Cl2, from an eLabFTW record (RWTH Aachen); only the two steps ticked as finished in the record |
+| `projects/fdca_cl2_elabftw_7849_all_steps/` | the same record, with all six steps of the procedure assumed done as written |
+| `projects/chemotion_example/` | reductive catalytic fractionation (RCF) of spruce wood over Pd/C in methanol, two experiments, from a Chemotion ELN export (reactions LCJ-R5 and LCJ-R8) |
+| `projects/pba_synthesis/` | synthesis of Prussian blue analogues by co-precipitation in an annular flow reactor (Accelerated Materials), two experiments, lab files only (no ELN) |
+| `projects/hydrogenation_rdy_2026_09/` | batch hydrogenation of adiponitrile over platinum, two experiments, lab files only (no ELN) |
 
 ## Layout
 
@@ -92,18 +93,13 @@ python generator/workflow/check_context_requirements_consistency.py
 python generator/workflow/new_project.py <crate_identifier> [--eln <export.eln> | --experiments <n>]
 ```
 
-Several tests and checks need internet access (the RO-Crate JSON-LD context, PubChem, QUDT). Some
-tests refer to example series that are not part of this repository. The generator commits the
+Several tests and checks need internet access (the RO-Crate JSON-LD context, PubChem, QUDT). The generator commits the
 libraries to Git at the end of a real run, so run it in a clone of this repository, not in a
 downloaded ZIP.
 
 ## Notes on this version
 
-- The libraries are shared by all series, so they also contain entries from series that are not
-  published here; some usage histories therefore point to crates that are not in this repository.
-- The overviews in `docs/` were generated with all example series of the thesis. Built again in
-  this repository, their usage counts change, so the `--check` of the overview scripts reports them
-  as out of date here.
+- The overviews in `docs/` were generated with the six example series of this repository.
 - The crates record the Git commit of the library state they were built against. Those commits
   belong to the development repository and do not exist here.
 - Comments in the libraries and curation files often say who suggested or confirmed a value
@@ -137,7 +133,6 @@ The example series are based on data that others kindly made available:
 Many thanks to all of them.
 
 
-## Licence
 
 ## Licence
 

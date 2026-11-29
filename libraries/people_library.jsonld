@@ -143,7 +143,28 @@
             "@id": "organization:CEB"
           }
         ]
+    },
+
+    
+    {
+      "@id": "person:CongjianLin",
+      "@type": 
+        [
+          "schema:Person",
+          "hlo:Fixed"
+        ],
+      "schema:name": "Congjian Lin",
+      "schema:givenName": "Congjian",
+      "schema:familyName": "Lin",
+      "org:memberOf":
+        [
+          {
+            "@id": "organization:NTU"
+          }
+        ],
+      "schema:description": "Exported the Chemotion collection with the RCF reactions LCJ-R1 to LCJ-R9 and gave it to Laura Fadler as an example (05.10.2026); named as creator of its analysis datasets. No ORCID in the export. Membership of NTU given by Laura Fadler on 05.10.2026."
     }
+
 
   ]
 }

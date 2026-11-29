@@ -12,7 +12,7 @@ format: setup-sheet-v1
 # the ELN is an assumption of Claude Code (Laura Fadler: "feel free to make assumptions you are
 # sure of or that you think are sensible"), not confirmed yet.
 
-source: "C: setup sheet written by Claude Code for the eLabFTW case study (night of 02./03.10.2026, assumptions allowed by Laura Fadler; not yet confirmed)"
+source: "C: setup sheet written by Claude Code for the eLabFTW case study (night of 02./03.10.2026, assumptions allowed by Laura Fadler; confirmed by Laura Fadler on 29.11.2026)"
 
 series:
   short_name: fdca_cl2_elabftw_7849_all_steps
@@ -25,14 +25,14 @@ series:
     chlorination of 2,5-furandicarboxylic acid with thionyl chloride, DMF as catalyst, after the literature
     procedure https://doi.org/10.1021/acs.iecr.5c01863. Variant: all six steps as if performed - only steps 1 and 2 are ticked in the record; steps 3 to 6 (reflux, distilling, recrystallizing, drying) assumed done as written.
   source:
-    description: "X: ELN eLabFTW 7849, title, category, team, link and the record's text (written by Claude Code, 04.10.2026)"
+    description: "X: ELN eLabFTW 7849, title, category, team, link and the record's text (written by Claude Code, 04.10.2026), confirmed by Laura Fadler on 29.11.2026"
     short_name: "C: identifier chosen for the crate (Laura Fadler, 03.10.2026)"
-    completed: "C: completed - the case study (variant: all six steps as if performed) is a snapshot of record 7849; the further record of the export (8218) would be a series of its own. Completed also so that the hydrogenation stays the only open crate the tools fall back on (decided by Claude Code, not yet confirmed)"
+    completed: "C: completed - the case study (variant: all six steps as if performed) is a snapshot of record 7849; the further record of the export (8218) would be a series of its own. (decided by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
 
 people:                                        # the ELN names only the author of the record
   creator: [Lennard Schulte]
   experimenter: [Lennard Schulte]
-  source: "C: assumed - the author of the record planned and performed the experiment (suggested by Claude Code, not yet confirmed)"
+  source: "C: assumed - the author of the record planned and performed the experiment (suggested by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
 
 none:                                          # what explicitly does NOT exist
   categories:
@@ -47,7 +47,7 @@ none:                                          # what explicitly does NOT exist
     - task_details
     - emptied
     - reference_sources
-  source: "C: nothing more is known than the record says - assumed for the case study by Claude Code (not yet confirmed)"
+  source: "C: nothing more is known than the record says - assumed for the case study by Claude Code (confirmed by Laura Fadler on 29.11.2026)"
   sources:
     reference_sources: "C: no document is known for planned or literature values that do not name one (decided by Laura Fadler, 04.10.2026)"
 
@@ -80,12 +80,12 @@ materials:
         structure: crystalline
         dispersion: dispersed
     source:
-      state: "C: thionyl chloride is a liquid; the solid FDCA is counted to the liquid phase, as the solid benzoic acid in the amidation (assumed by Claude Code - the record speaks of a suspension only implicitly)"
-      species: "X: ELN eLabFTW 7849, steps 1 and 2 (FDCA, SOCl2, N,N-dimethylformamide), step 6 (2,5-furandicarboxylic acid chloride), the adjustment 'N2 Purge ... to remove hcl/so2' and step 5 (hexane) - the participants of the reaction and what is added later (assumed by Claude Code; hexane and nitrogen as materials since 04.10.2026, Laura Fadler)"
+      state: "C: thionyl chloride is a liquid; the solid FDCA is counted to the liquid phase, as the solid benzoic acid in the amidation (assumed by Claude Code - the record speaks of a suspension only implicitly), confirmed by Laura Fadler on 29.11.2026"
+      species: "X: ELN eLabFTW 7849, steps 1 and 2 (FDCA, SOCl2, N,N-dimethylformamide), step 6 (2,5-furandicarboxylic acid chloride), the adjustment 'N2 Purge ... to remove hcl/so2' and step 5 (hexane) - the participants of the reaction and what is added later (assumed by Claude Code; hexane and nitrogen as materials since 04.10.2026, Laura Fadler), confirmed by Laura Fadler on 29.11.2026"
       phases: "C: the gas above the liquid (reflux, purging, distilling) and the solid left after distilling, recrystallized in the flask - one phase each over the whole run (assumed by Claude Code, 04.10.2026)"
-      structure: "X: ELN eLabFTW 7849, step 5 'recrystallized' - crystals (assumed by Claude Code)"
-      dispersion: "C: one continuous liquid (assumed by Claude Code)"
-      solvents: "C: thionyl chloride is used in excess (3.5 equivalents) without another solvent - it is the medium; hexane is the solvent of the recrystallization (assumed by Claude Code)"
+      structure: "X: ELN eLabFTW 7849, step 5 'recrystallized' - crystals (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      dispersion: "C: one continuous liquid (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      solvents: "C: thionyl chloride is used in excess (3.5 equivalents) without another solvent - it is the medium; hexane is the solvent of the recrystallization (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
   - name: Isolated_Product                     # the isolated product - in the assumed container (04.10.2026)
     content_of: product_container_100mL_01
     phases:
@@ -98,7 +98,7 @@ materials:
       phases: "X: ELN eLabFTW 7849, step 6 'White needle-like crystals of 2,5-furandicarboxylic acid chloride were obtained'"
       state: "X: ELN eLabFTW 7849, step 6 'crystals'"
       structure: "X: ELN eLabFTW 7849, step 6 'White needle-like crystals'"
-      dispersion: "C: assumed by Claude Code"
+      dispersion: "C: assumed by Claude Code, confirmed by Laura Fadler on 29.11.2026"
       content_of: "C: where the crystals were kept is not known - an assumed container (Laura Fadler, 04.10.2026)"
 
 uncontained_streams:                           # one stream per substance added, from its container (placeholders since 08.10.2026)
@@ -109,11 +109,11 @@ uncontained_streams:                           # one stream per substance added,
       - {name: FDCA_Phase, state: solid, species: ["2,5-Furandicarboxylic acid"], structure: crystalline, dispersion: continuous}
     to_phase: Liquid_Phase
     source:
-      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code)"
-      to_phase: "C: the phase of the flask the stream enters or leaves (suggested by Claude Code, 04.10.2026, product chain decided by Laura Fadler)"
-      state: "C: FDCA is a solid (assumed by Claude Code)"
-      structure: "C: FDCA is a crystalline powder (assumed by Claude Code)"
-      dispersion: "C: assumed by Claude Code"
+      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      to_phase: "C: the phase of the flask the stream enters or leaves (suggested by Claude Code, 04.10.2026, product chain decided by Laura Fadler), confirmed by Laura Fadler on 29.11.2026"
+      state: "C: FDCA is a solid (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      structure: "C: FDCA is a crystalline powder (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      dispersion: "C: assumed by Claude Code, confirmed by Laura Fadler on 29.11.2026"
   - name: SOCl2_Charge
     from: bottle_thionyl_chloride_01_opening
     to: three_neck_flask_100mL_01
@@ -121,10 +121,10 @@ uncontained_streams:                           # one stream per substance added,
       - {name: SOCl2_Phase, state: liquid, species: [Thionyl chloride], dispersion: continuous}
     to_phase: Liquid_Phase
     source:
-      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code)"
-      to_phase: "C: the phase of the flask the stream enters or leaves (suggested by Claude Code, 04.10.2026, product chain decided by Laura Fadler)"
-      state: "C: thionyl chloride is a liquid (assumed by Claude Code)"
-      dispersion: "C: assumed by Claude Code"
+      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      to_phase: "C: the phase of the flask the stream enters or leaves (suggested by Claude Code, 04.10.2026, product chain decided by Laura Fadler), confirmed by Laura Fadler on 29.11.2026"
+      state: "C: thionyl chloride is a liquid (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      dispersion: "C: assumed by Claude Code, confirmed by Laura Fadler on 29.11.2026"
   - name: DMF_Charge
     from: bottle_dmf_svt_01_opening
     to: three_neck_flask_100mL_01
@@ -132,10 +132,10 @@ uncontained_streams:                           # one stream per substance added,
       - {name: DMF_Phase, state: liquid, species: ["N,N-Dimethylformamide"], dispersion: continuous}
     to_phase: Liquid_Phase
     source:
-      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code)"
-      to_phase: "C: the phase of the flask the stream enters or leaves (suggested by Claude Code, 04.10.2026, product chain decided by Laura Fadler)"
+      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      to_phase: "C: the phase of the flask the stream enters or leaves (suggested by Claude Code, 04.10.2026, product chain decided by Laura Fadler), confirmed by Laura Fadler on 29.11.2026"
       state: "X: ELN eLabFTW 7849, step 2 '0.073 g (82 µL) of N,N-dimethylformamide' - given as a volume, a liquid"
-      dispersion: "C: assumed by Claude Code"
+      dispersion: "C: assumed by Claude Code, confirmed by Laura Fadler on 29.11.2026"
 
   - name: N2_Purge
     from: n2_cylinder_svt_01_opening
@@ -144,8 +144,8 @@ uncontained_streams:                           # one stream per substance added,
       - {name: N2_Phase, state: gaseous, species: [Nitrogen], dispersion: continuous}
     to_phase: Gas_Phase
     source:
-      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code)"
-      to_phase: "C: the phase of the flask the stream enters or leaves (suggested by Claude Code, 04.10.2026, product chain decided by Laura Fadler)"
+      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      to_phase: "C: the phase of the flask the stream enters or leaves (suggested by Claude Code, 04.10.2026, product chain decided by Laura Fadler), confirmed by Laura Fadler on 29.11.2026"
       phases: "X: ELN eLabFTW 7849, adjustment 'N2 Purge with a ptfe hose into the liquid to remove hcl/so2 faster' - the supply is not named (assumed by Claude Code)"
   - name: Hexane_Charge
     from: bottle_hexane_01_opening
@@ -154,8 +154,8 @@ uncontained_streams:                           # one stream per substance added,
       - {name: Hexane_Phase, state: liquid, species: [Hexane], dispersion: continuous}
     to_phase: Liquid_Phase
     source:
-      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code)"
-      to_phase: "C: the phase of the flask the stream enters or leaves (suggested by Claude Code, 04.10.2026, product chain decided by Laura Fadler)"
+      from: "C: an assumed container of the libraries (a placeholder, allowed by Laura Fadler on 08.10.2026; Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      to_phase: "C: the phase of the flask the stream enters or leaves (suggested by Claude Code, 04.10.2026, product chain decided by Laura Fadler), confirmed by Laura Fadler on 29.11.2026"
       phases: "X: ELN eLabFTW 7849, step 5 'recrystallized twice with hexane' - amount and bottle not known (assumed by Claude Code)"
   - name: Offgas_Stream
     from: three_neck_flask_100mL_01
@@ -164,7 +164,7 @@ uncontained_streams:                           # one stream per substance added,
       - {name: Offgas_Phase, state: gaseous, species: [Sulfur dioxide, Hydrogen chloride, Nitrogen], dispersion: continuous}
     from_phase: Gas_Phase
     source:
-      from_phase: "C: the phase of the flask the stream enters or leaves (suggested by Claude Code, 04.10.2026, product chain decided by Laura Fadler)"
+      from_phase: "C: the phase of the flask the stream enters or leaves (suggested by Claude Code, 04.10.2026, product chain decided by Laura Fadler), confirmed by Laura Fadler on 29.11.2026"
       phases: "X: ELN eLabFTW 7849, adjustment 'to remove hcl/so2 faster' - the gases leave with the nitrogen; where to is not known (assumed by Claude Code)"
   - name: Distillate_Stream
     from: three_neck_flask_100mL_01
@@ -173,7 +173,7 @@ uncontained_streams:                           # one stream per substance added,
       - {name: Distillate_Phase, state: gaseous, species: [Thionyl chloride], dispersion: continuous}
     from_phase: Gas_Phase
     source:
-      from_phase: "C: the phase of the flask the stream enters or leaves (suggested by Claude Code, 04.10.2026, product chain decided by Laura Fadler)"
+      from_phase: "C: the phase of the flask the stream enters or leaves (suggested by Claude Code, 04.10.2026, product chain decided by Laura Fadler), confirmed by Laura Fadler on 29.11.2026"
       phases: "X: ELN eLabFTW 7849, step 4 'the excess SOCl2 was distilled under reduced pressure' - as vapour leaving the flask; condenser and receiver not named (assumed by Claude Code)"
   - name: Mother_Liquor_Stream
     from: three_neck_flask_100mL_01
@@ -182,7 +182,7 @@ uncontained_streams:                           # one stream per substance added,
       - {name: Mother_Liquor_Phase, state: liquid, species: [Hexane], solvents: [Hexane], dispersion: continuous}
     from_phase: Liquid_Phase
     source:
-      from_phase: "C: the phase of the flask the stream enters or leaves (suggested by Claude Code, 04.10.2026, product chain decided by Laura Fadler)"
+      from_phase: "C: the phase of the flask the stream enters or leaves (suggested by Claude Code, 04.10.2026, product chain decided by Laura Fadler), confirmed by Laura Fadler on 29.11.2026"
       phases: "X: ELN eLabFTW 7849, step 5 'recrystallized twice with hexane' - the hexane is separated from the crystals; what else it carries is not known (assumed by Claude Code)"
   - name: Product_Stream
     from: three_neck_flask_100mL_01
@@ -191,15 +191,15 @@ uncontained_streams:                           # one stream per substance added,
       - {name: Product_Transfer_Phase, state: solid, species: ["2,5-Furandicarbonyl dichloride"], structure: crystalline, dispersion: dispersed}
     from_phase: Crystal_Phase
     source:
-      from_phase: "C: the phase of the flask the stream enters or leaves (suggested by Claude Code, 04.10.2026, product chain decided by Laura Fadler)"
+      from_phase: "C: the phase of the flask the stream enters or leaves (suggested by Claude Code, 04.10.2026, product chain decided by Laura Fadler), confirmed by Laura Fadler on 29.11.2026"
       phases: "X: ELN eLabFTW 7849, step 6 'White needle-like crystals ... were obtained' - taken out of the flask into the assumed container (assumed by Claude Code, 04.10.2026)"
 
 reactions:                                     # from the Reaction Library
   - name: Chlorination of 2,5-furandicarboxylic acid with thionyl chloride
     in_phase: Liquid_Phase
     source:
-      name: "C: reaction of the Reaction Library curated from the ELN record (reaction:Chlorination_FDCA_ThionylChloride, suggested by Claude Code)"
-      in_phase: "C: in the liquid thionyl chloride under reflux (assumed by Claude Code)"
+      name: "C: reaction of the Reaction Library curated from the ELN record (reaction:Chlorination_FDCA_ThionylChloride, suggested by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      in_phase: "C: in the liquid thionyl chloride under reflux (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
 
 tasks:                                         # procedure after the steps of the record
   - name: Weighing FDCA and thionyl chloride
@@ -210,15 +210,15 @@ tasks:                                         # procedure after the steps of th
     performers: [Lennard Schulte]
     description: 'The masses of step 1 of the ELN record: "15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2 were added into a 100 mL three-necked flask". The record''s text (the literature procedure) gives 15.6094 g and 41.6396 g - the step gives what was weighed.'
     source:
-      name: "C: named after what the task does (suggested by Claude Code)"
-      equipment: "C: not known which balance (assumed by Claude Code)"
-      determines: "C: the masses of the ticked step differ from the literature in the text - read as weighed (assumed by Claude Code)"
-      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      name: "C: named after what the task does (suggested by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      equipment: "C: not known which balance (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      determines: "C: the masses of the ticked step differ from the literature in the text - read as weighed (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
       description: "X: ELN eLabFTW 7849, step 1 and the record's text"
   - name: Experimental procedure               # built by the generator; its start is required
     times: {start: "2026-02-19T12:40:35+01:00", end: "2026-02-21T12:00:00+01:00", kind: assumed}
     source:
-      times: "C: assumed - from the creation of the record (19.02.2026 12:40:35); steps 3 to 6 are not ticked, assumed done after steps 1 and 2 were ticked (19.02.2026 14:05:20, ELN changelog): reflux 2 h, distilling, recrystallizing twice, drying 12 h - end 21.02.2026 12:00 (suggested by Claude Code, not yet confirmed)"
+      times: "C: assumed - from the creation of the record (19.02.2026 12:40:35); steps 3 to 6 are not ticked, assumed done after steps 1 and 2 were ticked (19.02.2026 14:05:20, ELN changelog): reflux 2 h, distilling, recrystallizing twice, drying 12 h - end 21.02.2026 12:00 (suggested by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
   - name: Assuming the times of the experiment
     determines: [Experimental procedure/times]
     description: >-
@@ -231,7 +231,7 @@ tasks:                                         # procedure after the steps of th
     performers: [Laura Fadler]
     source:
       name: "C: as in the amidation"
-      determines: "C: assumed - from the creation of the record (19.02.2026 12:40:35); steps 3 to 6 are not ticked, assumed done after steps 1 and 2 were ticked (19.02.2026 14:05:20, ELN changelog): reflux 2 h, distilling, recrystallizing twice, drying 12 h - end 21.02.2026 12:00 (suggested by Claude Code, not yet confirmed)"
+      determines: "C: assumed - from the creation of the record (19.02.2026 12:40:35); steps 3 to 6 are not ticked, assumed done after steps 1 and 2 were ticked (19.02.2026 14:05:20, ELN changelog): reflux 2 h, distilling, recrystallizing twice, drying 12 h - end 21.02.2026 12:00 (suggested by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
       description: "E: ELN eLabFTW 7849, experiment_date, entry_created, changelog of the steps"
       performers: "C: the person who builds the crate makes its assumptions (Laura Fadler, 01.10.2026)"
   - name: Planning the series                  # built by the generator
@@ -242,8 +242,8 @@ tasks:                                         # procedure after the steps of th
     determines: [reaction_table, conditions]
     performers: [Lennard Schulte]
     source:
-      determines: "C: the amounts in mol, the DMF of step 2 and the conditions of steps 3 and 5 are those of the literature procedure the record quotes - planned (assumed by Claude Code)"
-      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      determines: "C: the amounts in mol, the DMF of step 2 and the conditions of steps 3 and 5 are those of the literature procedure the record quotes - planned (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
       description: "X: ELN eLabFTW 7849, the record's text opens with the link 'https://pubs.acs.org/doi/10.1021/acs.iecr.5c01863' - the literature procedure these planned values repeat (written into the description - the source of a value stands at its reference, rule 4.1; Laura Fadler, 04.10.2026)"
   - name: Adding FDCA and thionyl chloride
     type: transfer
@@ -260,7 +260,7 @@ tasks:                                         # procedure after the steps of th
       equipment: "C: the containers it adds from are assumed placeholders (Laura Fadler, 08.10.2026)"
       functions: "C: Charging, as the adding tasks of the amidation"
       part_of: "C: adding comes before the reaction, as in the amidation"
-      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
       description: "X: ELN eLabFTW 7849, step 1"
   - name: Stirring the mixture
     type: operation
@@ -271,11 +271,11 @@ tasks:                                         # procedure after the steps of th
     description: 'Step 2 of the ELN record: "After stirring well, 0.073 g (82 µL) of N,N-dimethylformamide was added".'
     source:
       name: "X: ELN eLabFTW 7849, step 2 'After stirring well' (ticked as finished on 20.02.2026)"
-      type: "C: stirring is an operation (assumed by Claude Code)"
-      equipment: "C: the flask; the stirrer is not named (assumed by Claude Code)"
-      functions: "C: Mixing - stirring (assumed by Claude Code)"
+      type: "C: stirring is an operation (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      equipment: "C: the flask; the stirrer is not named (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      functions: "C: Mixing - stirring (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
       part_of: "C: before the DMF is added, still part of the preparation (assumed by Claude Code)"
-      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
       description: "X: ELN eLabFTW 7849, step 2"
   - name: Adding DMF
     type: transfer
@@ -292,7 +292,7 @@ tasks:                                         # procedure after the steps of th
       equipment: "C: the containers it adds from are assumed placeholders (Laura Fadler, 08.10.2026)"
       functions: "C: Charging, as the adding tasks of the amidation"
       part_of: "C: adding the catalyst comes before the reaction (assumed by Claude Code)"
-      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
       description: "X: ELN eLabFTW 7849, step 2"
   - name: Reacting under reflux               # the task that brings the reaction about (rule 4.9)
     type: task
@@ -307,7 +307,7 @@ tasks:                                         # procedure after the steps of th
       part_of: "C: the task that brings about the reaction hangs in the main operation (rule 4.9)"
       aims_at: "C: the task that brings about the reaction aims at it (rule 4.9)"
       functions: "C: ReactingChemicals (rule 4.9)"
-      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
       description: "X: ELN eLabFTW 7849, step 3 (° written as the Symbol-font character U+F0B0)"
   - name: Observing the colour of the reaction solution
     type: observation
@@ -321,9 +321,9 @@ tasks:                                         # procedure after the steps of th
       name: "X: ELN eLabFTW 7849, step 3 'until the reaction solution was a yellowish-green transparent liquid'"
       type: "C: the end of the reflux was judged by looking at the solution (Laura Fadler, 03.10.2026)"
       part_of: "C: a task that only determines values hangs under Establishing the values, like the weighing (generator)"
-      time_source: "C: the moment is not read off a clock - only limits, from the ticked steps and the assumed end (assumed by Claude Code)"
-      equipment: "C: by eye, no instrument named (assumed by Claude Code)"
-      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      time_source: "C: the moment is not read off a clock - only limits, from the ticked steps and the assumed end (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      equipment: "C: by eye, no instrument named (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
       observes: "X: ELN eLabFTW 7849, step 3 'until the reaction solution was a yellowish-green transparent liquid'"
       description: "X: ELN eLabFTW 7849, step 3 'until the reaction solution was a yellowish-green transparent liquid'"
   - name: Observing the colour of the FDCA
@@ -337,8 +337,8 @@ tasks:                                         # procedure after the steps of th
       name: "X: ELN eLabFTW 7849, note 'The FDCA was already slightly yellow, hope is that hexane recrystallization deals with that too.'"
       type: "C: seen by eye - an observation without a value; what was seen stands in the description (Laura Fadler, 04.10.2026)"
       part_of: "C: before or while charging (assumed by Claude Code)"
-      equipment: "C: by eye (assumed by Claude Code)"
-      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      equipment: "C: by eye (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
       observes: "X: ELN eLabFTW 7849, note 'The FDCA was already slightly yellow, hope is that hexane recrystallization deals with that too.'"
       description: "X: ELN eLabFTW 7849, note 'The FDCA was already slightly yellow, hope is that hexane recrystallization deals with that too.'"
   - name: Observing the product
@@ -351,9 +351,9 @@ tasks:                                         # procedure after the steps of th
     source:
       name: "X: ELN eLabFTW 7849, step 6 'White needle-like crystals of 2,5-furandicarboxylic acid chloride were obtained'"
       type: "C: seen by eye - an observation without a value; what was seen stands in the description (Laura Fadler, 04.10.2026)"
-      part_of: "C: at the end of the work-up (assumed by Claude Code)"
-      equipment: "C: by eye (assumed by Claude Code)"
-      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      part_of: "C: at the end of the work-up (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      equipment: "C: by eye (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
       observes: "X: ELN eLabFTW 7849, step 6 'White needle-like crystals of 2,5-furandicarboxylic acid chloride were obtained'"
       description: "X: ELN eLabFTW 7849, step 6 'White needle-like crystals of 2,5-furandicarboxylic acid chloride were obtained'"
   - name: Heating to reflux
@@ -365,11 +365,11 @@ tasks:                                         # procedure after the steps of th
     description: 'Step 3 of the ELN record: "The flask was ramped up to reflux at a temperature of about 78-87 °C."'
     source:
       name: "X: ELN eLabFTW 7849, step 3 (not ticked; performed in this variant - Laura Fadler, 03.10.2026)"
-      type: "C: assumed by Claude Code"
-      part_of: "C: heating goes on while the reaction runs (assumed by Claude Code)"
-      equipment: "C: the flask; the heater is not named (assumed by Claude Code)"
-      functions: "C: Heating (assumed by Claude Code)"
-      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      type: "C: assumed by Claude Code, confirmed by Laura Fadler on 29.11.2026"
+      part_of: "C: heating goes on while the reaction runs (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      equipment: "C: the flask; the heater is not named (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      functions: "C: Heating (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
       description: "X: ELN eLabFTW 7849, step 3 (not ticked; performed in this variant - Laura Fadler, 03.10.2026)"
   - name: Purging with nitrogen
     type: operation
@@ -381,12 +381,12 @@ tasks:                                         # procedure after the steps of th
     description: 'Adjustment in the text of the ELN record: "N2 Purge with a ptfe hose into the liquid to remove hcl/so2 faster". The nitrogen goes into the gas above the liquid in this model (the hose into the liquid is left out) and leaves with SO2 and HCl.'
     source:
       name: "X: ELN eLabFTW 7849, adjustment 'N2 Purge with a ptfe hose into the liquid to remove hcl/so2 faster'"
-      type: "C: assumed by Claude Code"
+      type: "C: assumed by Claude Code, confirmed by Laura Fadler on 29.11.2026"
       part_of: "C: removing HCl and SO2 while the reaction runs (assumed by Claude Code)"
-      equipment: "C: the flask; hose and nitrogen supply are not in the libraries (assumed by Claude Code); the container it adds from is an assumed placeholder (Laura Fadler, 08.10.2026)"
-      functions: "C: RemovingDissolvedGas - removing dissolved gases by bubbling an inert gas through the liquid (CPO definition; chosen by Claude Code; until 07.10.2026 named Degassing, renamed by Laura Fadler)"
-      aims_at: "X: ELN eLabFTW 7849, adjustment 'to remove hcl/so2 faster' - nitrogen in, SO2 and HCl out (Claude Code, 04.10.2026)"
-      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      equipment: "C: the flask; hose and nitrogen supply are not in the libraries (assumed by Claude Code); the container it adds from is an assumed placeholder (Laura Fadler, 08.10.2026), confirmed by Laura Fadler on 29.11.2026"
+      functions: "C: RemovingDissolvedGas - removing dissolved gases by bubbling an inert gas through the liquid (CPO definition; chosen by Claude Code; until 07.10.2026 named Degassing, renamed by Laura Fadler), confirmed by Laura Fadler on 29.11.2026"
+      aims_at: "X: ELN eLabFTW 7849, adjustment 'to remove hcl/so2 faster' - nitrogen in, SO2 and HCl out (Claude Code, 04.10.2026), confirmed by Laura Fadler on 29.11.2026"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
       description: "X: ELN eLabFTW 7849, the record's text"
   - name: Distilling off the excess thionyl chloride
     type: operation
@@ -398,12 +398,12 @@ tasks:                                         # procedure after the steps of th
     description: 'Step 4 of the ELN record: "At the end of the reaction, the excess SOCl2 was distilled under reduced pressure at the original reflux temperature." Reduced pressure: a planned upper bound of the pressure of the gas phase (below atmospheric) - the record gives no number. The product stays behind as a solid ("the remaining solid", step 5).'
     source:
       name: "X: ELN eLabFTW 7849, step 4 (not ticked; performed in this variant - Laura Fadler, 03.10.2026)"
-      type: "C: assumed by Claude Code"
+      type: "C: assumed by Claude Code, confirmed by Laura Fadler on 29.11.2026"
       part_of: "C: after the reaction (assumed by Claude Code)"
-      equipment: "C: the flask; the distillation apparatus is not named (assumed by Claude Code)"
-      functions: "C: Distilling (assumed by Claude Code)"
-      aims_at: "X: ELN eLabFTW 7849, steps 4 and 5 'the excess SOCl2 was distilled', 'The remaining solid' (Claude Code, 04.10.2026)"
-      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      equipment: "C: the flask; the distillation apparatus is not named (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      functions: "C: Distilling (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      aims_at: "X: ELN eLabFTW 7849, steps 4 and 5 'the excess SOCl2 was distilled', 'The remaining solid' (Claude Code, 04.10.2026), confirmed by Laura Fadler on 29.11.2026"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
       description: "X: ELN eLabFTW 7849, step 4 (not ticked; performed in this variant - Laura Fadler, 03.10.2026)"
   - name: Recrystallizing from hexane
     type: operation
@@ -415,12 +415,12 @@ tasks:                                         # procedure after the steps of th
     description: 'Step 5 of the ELN record: "The remaining solid was recrystallized twice with hexane". Twice: hexane in, the solid dissolved and crystallized again, the hexane taken off - once per round; the two rounds are not told apart in this model.'
     source:
       name: "X: ELN eLabFTW 7849, step 5 (not ticked; performed in this variant - Laura Fadler, 03.10.2026)"
-      type: "C: assumed by Claude Code"
+      type: "C: assumed by Claude Code, confirmed by Laura Fadler on 29.11.2026"
       part_of: "C: after the reaction (assumed by Claude Code)"
-      equipment: "C: the flask is assumed - the record does not say where (Claude Code); the container it adds from is an assumed placeholder (Laura Fadler, 08.10.2026)"
-      functions: "C: Crystallizing, which includes recrystallizing (CPO definition; chosen by Claude Code)"
-      aims_at: "X: ELN eLabFTW 7849, step 5 'recrystallized twice with hexane' (Claude Code, 04.10.2026)"
-      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      equipment: "C: the flask is assumed - the record does not say where (Claude Code); the container it adds from is an assumed placeholder (Laura Fadler, 08.10.2026), confirmed by Laura Fadler on 29.11.2026"
+      functions: "C: Crystallizing, which includes recrystallizing (CPO definition; chosen by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      aims_at: "X: ELN eLabFTW 7849, step 5 'recrystallized twice with hexane' (Claude Code, 04.10.2026), confirmed by Laura Fadler on 29.11.2026"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
       description: "X: ELN eLabFTW 7849, step 5 (not ticked; performed in this variant - Laura Fadler, 03.10.2026)"
   - name: Transferring the crystals into the container
     type: transfer
@@ -431,14 +431,14 @@ tasks:                                         # procedure after the steps of th
     aims_at: ["2,5-Furandicarbonyl dichloride from Crystal_Phase to Product_Transfer_Phase", "2,5-Furandicarbonyl dichloride from Product_Transfer_Phase to Product_Phase"]
     description: 'Not a step of the ELN record: the crystals were taken out of the flask - where they were kept is not known; an assumed container.'
     source:
-      name: "C: the product has to leave the flask to be dried and kept - not in the record (assumed by Claude Code, 04.10.2026; container decided by Laura Fadler)"
-      type: "C: the product has to leave the flask to be dried and kept - not in the record (assumed by Claude Code, 04.10.2026; container decided by Laura Fadler)"
-      part_of: "C: the product has to leave the flask to be dried and kept - not in the record (assumed by Claude Code, 04.10.2026; container decided by Laura Fadler)"
-      equipment: "C: the product has to leave the flask to be dried and kept - not in the record (assumed by Claude Code, 04.10.2026; container decided by Laura Fadler)"
-      functions: "C: TransferringMaterial - from one container into another (chosen by Claude Code)"
-      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
-      aims_at: "C: the product has to leave the flask to be dried and kept - not in the record (assumed by Claude Code, 04.10.2026; container decided by Laura Fadler)"
-      description: "C: the product has to leave the flask to be dried and kept - not in the record (assumed by Claude Code, 04.10.2026; container decided by Laura Fadler)"
+      name: "C: the product has to leave the flask to be dried and kept - not in the record (assumed by Claude Code, 04.10.2026; container decided by Laura Fadler), confirmed by Laura Fadler on 29.11.2026"
+      type: "C: the product has to leave the flask to be dried and kept - not in the record (assumed by Claude Code, 04.10.2026; container decided by Laura Fadler), confirmed by Laura Fadler on 29.11.2026"
+      part_of: "C: the product has to leave the flask to be dried and kept - not in the record (assumed by Claude Code, 04.10.2026; container decided by Laura Fadler), confirmed by Laura Fadler on 29.11.2026"
+      equipment: "C: the product has to leave the flask to be dried and kept - not in the record (assumed by Claude Code, 04.10.2026; container decided by Laura Fadler), confirmed by Laura Fadler on 29.11.2026"
+      functions: "C: TransferringMaterial - from one container into another (chosen by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
+      aims_at: "C: the product has to leave the flask to be dried and kept - not in the record (assumed by Claude Code, 04.10.2026; container decided by Laura Fadler), confirmed by Laura Fadler on 29.11.2026"
+      description: "C: the product has to leave the flask to be dried and kept - not in the record (assumed by Claude Code, 04.10.2026; container decided by Laura Fadler), confirmed by Laura Fadler on 29.11.2026"
   - name: Drying at 110 °C
     type: operation
     part_of: Work-up
@@ -448,11 +448,11 @@ tasks:                                         # procedure after the steps of th
     description: 'Step 5 of the ELN record: "... and dried at 110 °C for 12 h." Step 6: "White needle-like crystals of 2,5-furandicarboxylic acid chloride were obtained."'
     source:
       name: "X: ELN eLabFTW 7849, step 5 (not ticked; performed in this variant - Laura Fadler, 03.10.2026)"
-      type: "C: assumed by Claude Code"
+      type: "C: assumed by Claude Code, confirmed by Laura Fadler on 29.11.2026"
       part_of: "C: after the reaction (assumed by Claude Code)"
-      equipment: "C: in the assumed container - the oven is not named (Claude Code, 04.10.2026)"
-      functions: "C: Drying (assumed by Claude Code)"
-      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, not yet confirmed)"
+      equipment: "C: in the assumed container - the oven is not named (Claude Code, 04.10.2026), confirmed by Laura Fadler on 29.11.2026"
+      functions: "C: Drying (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      performers: "C: assumed - the author of the record performed it (suggested by Claude Code, confirmed by Laura Fadler on 29.11.2026)"
       description: "X: ELN eLabFTW 7849, steps 5 and 6 (° written as the Symbol-font character U+F0B0)"
   - name: Preparation
     equipment: []
@@ -491,9 +491,9 @@ values:                                        # values by hand from the free te
     source:
       value: "X: ELN eLabFTW 7849, step 1 '15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2'"
       unit: "X: ELN eLabFTW 7849, step 1 '15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2'"
-      kind: "C: the masses of the ticked step differ from the literature in the text - read as weighed (assumed by Claude Code)"
-      exact: "C: the step gives numbers, not ranges (assumed by Claude Code)"
-      determined_by: "C: the masses of the ticked step differ from the literature in the text - read as weighed (assumed by Claude Code)"
+      kind: "C: the masses of the ticked step differ from the literature in the text - read as weighed (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      exact: "C: the step gives numbers, not ranges (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      determined_by: "C: the masses of the ticked step differ from the literature in the text - read as weighed (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
   - at: FDCA_Charge/FDCA_Phase
     of: "2,5-Furandicarboxylic acid"
     experiment: 1
@@ -508,8 +508,8 @@ values:                                        # values by hand from the free te
       document: "X: ELN eLabFTW 7849, the record's text opens with the link 'https://pubs.acs.org/doi/10.1021/acs.iecr.5c01863' - the literature procedure these planned values repeat"
       value: "X: ELN eLabFTW 7849, step 1 '15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2'"
       unit: "X: ELN eLabFTW 7849, step 1 '15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2'"
-      kind: "C: the amounts in mol are those of the literature procedure - planned (assumed by Claude Code)"
-      exact: "C: the step gives numbers, not ranges (assumed by Claude Code)"
+      kind: "C: the amounts in mol are those of the literature procedure - planned (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      exact: "C: the step gives numbers, not ranges (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
   - at: SOCl2_Charge/SOCl2_Phase
     experiment: 1
     quantity: mass
@@ -521,9 +521,9 @@ values:                                        # values by hand from the free te
     source:
       value: "X: ELN eLabFTW 7849, step 1 '15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2'"
       unit: "X: ELN eLabFTW 7849, step 1 '15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2'"
-      kind: "C: the masses of the ticked step differ from the literature in the text - read as weighed (assumed by Claude Code)"
-      exact: "C: the step gives numbers, not ranges (assumed by Claude Code)"
-      determined_by: "C: the masses of the ticked step differ from the literature in the text - read as weighed (assumed by Claude Code)"
+      kind: "C: the masses of the ticked step differ from the literature in the text - read as weighed (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      exact: "C: the step gives numbers, not ranges (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      determined_by: "C: the masses of the ticked step differ from the literature in the text - read as weighed (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
   - at: SOCl2_Charge/SOCl2_Phase
     of: Thionyl chloride
     experiment: 1
@@ -538,8 +538,8 @@ values:                                        # values by hand from the free te
       document: "X: ELN eLabFTW 7849, the record's text opens with the link 'https://pubs.acs.org/doi/10.1021/acs.iecr.5c01863' - the literature procedure these planned values repeat"
       value: "X: ELN eLabFTW 7849, step 1 '15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2'"
       unit: "X: ELN eLabFTW 7849, step 1 '15.66 g (0.1 mol) of FDCA and 41.71 g (0.35 mol) of SOCl2'"
-      kind: "C: the amounts in mol are those of the literature procedure - planned (assumed by Claude Code)"
-      exact: "C: the step gives numbers, not ranges (assumed by Claude Code)"
+      kind: "C: the amounts in mol are those of the literature procedure - planned (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      exact: "C: the step gives numbers, not ranges (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
   - at: DMF_Charge/DMF_Phase
     experiment: 1
     quantity: mass
@@ -553,8 +553,8 @@ values:                                        # values by hand from the free te
       document: "X: ELN eLabFTW 7849, the record's text opens with the link 'https://pubs.acs.org/doi/10.1021/acs.iecr.5c01863' - the literature procedure these planned values repeat"
       value: "X: ELN eLabFTW 7849, step 2 '0.073 g (82 µL) of N,N-dimethylformamide' (µ written as the Symbol-font character U+F06D)"
       unit: "X: ELN eLabFTW 7849, step 2 '0.073 g (82 µL) of N,N-dimethylformamide' (µ written as the Symbol-font character U+F06D)"
-      kind: "C: the same numbers as the literature procedure in the text - planned (assumed by Claude Code)"
-      exact: "C: the step gives numbers, not ranges (assumed by Claude Code)"
+      kind: "C: the same numbers as the literature procedure in the text - planned (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      exact: "C: the step gives numbers, not ranges (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
   - at: DMF_Charge/DMF_Phase
     experiment: 1
     quantity: volume
@@ -566,10 +566,10 @@ values:                                        # values by hand from the free te
     document: "https://doi.org/10.1021/acs.iecr.5c01863"
     source:
       document: "X: ELN eLabFTW 7849, the record's text opens with the link 'https://pubs.acs.org/doi/10.1021/acs.iecr.5c01863' - the literature procedure these planned values repeat"
-      value: "X: ELN eLabFTW 7849, step 2 '82 µL' (µ written as the Symbol-font character U+F06D). 0.073 g of DMF at a density of about 0.944 g/mL are about 77 µL, not 82 µL - the record (and the literature it repeats) is not consistent here; both numbers are kept as given (marked by Claude Code, 04.10.2026, after the review by Claude Chat)"
+      value: "X: ELN eLabFTW 7849, step 2 '82 µL' (µ written as the Symbol-font character U+F06D). 0.073 g of DMF at a density of about 0.944 g/mL are about 77 µL, not 82 µL - the record (and the literature it repeats) is not consistent here; both numbers are kept as given (marked by Claude Code, 04.10.2026, after the review by Claude Chat), confirmed by Laura Fadler on 29.11.2026"
       unit: "X: ELN eLabFTW 7849, step 2 'µL' (microlitre in the unit table since 03.10.2026)"
-      kind: "C: the same numbers as the literature procedure in the text - planned (assumed by Claude Code)"
-      exact: "C: the step gives numbers, not ranges (assumed by Claude Code)"
+      kind: "C: the same numbers as the literature procedure in the text - planned (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      exact: "C: the step gives numbers, not ranges (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
   - at: Reaction_Mixture/Liquid_Phase
     experiment: 1
     quantity: temperature
@@ -585,7 +585,7 @@ values:                                        # values by hand from the free te
       lower: "X: ELN eLabFTW 7849, step 3 'ramped up to reflux at a temperature of about 78-87 °C' (° written as U+F0B0)"
       upper: "X: ELN eLabFTW 7849, step 3 'ramped up to reflux at a temperature of about 78-87 °C' (° written as U+F0B0)"
       unit: "X: ELN eLabFTW 7849, step 3 'ramped up to reflux at a temperature of about 78-87 °C' (° written as U+F0B0)"
-      kind: "C: the conditions of the literature procedure the step repeats - planned (assumed by Claude Code)"
+      kind: "C: the conditions of the literature procedure the step repeats - planned (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
       exact: "C: 'about 78-87' - a range (assumed by Claude Code)"
   - at: task:Reacting under reflux
     experiment: 1
@@ -599,7 +599,7 @@ values:                                        # values by hand from the free te
       document: "X: ELN eLabFTW 7849, the record's text opens with the link 'https://pubs.acs.org/doi/10.1021/acs.iecr.5c01863' - the literature procedure these planned values repeat"
       value: "X: ELN eLabFTW 7849, step 3 'the reaction was carried out for about 2.0 h under the reflux condition'"
       unit: "X: ELN eLabFTW 7849, step 3 'the reaction was carried out for about 2.0 h under the reflux condition'"
-      kind: "C: the duration of the literature procedure - planned (assumed by Claude Code)"
+      kind: "C: the duration of the literature procedure - planned (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
       determined_by: "C: the plan (assumed by Claude Code)"
   - at: task:Reacting under reflux
     experiment: 1
@@ -610,8 +610,8 @@ values:                                        # values by hand from the free te
     exact: false
     determined_by: Observing the colour of the reaction solution
     source:
-      lower: "C: not before steps 1 and 2 were first ticked as finished (19.02.2026 14:05:20, ELN eLabFTW 7849, changelog) - the reflux is step 3 (assumed by Claude Code)"
-      upper: "C: not after the assumed end of the experiment (21.02.2026 12:00, see 'Experimental procedure') (assumed by Claude Code)"
+      lower: "C: not before steps 1 and 2 were first ticked as finished (19.02.2026 14:05:20, ELN eLabFTW 7849, changelog) - the reflux is step 3 (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      upper: "C: not after the assumed end of the experiment (21.02.2026 12:00, see 'Experimental procedure') (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
       kind: "C: the end of the reflux was observed - the colour change of step 3 (Laura Fadler, 03.10.2026)"
       exact: "C: when the colour change was seen is not recorded - only limits (assumed by Claude Code)"
       determined_by: "X: ELN eLabFTW 7849, step 3 'until the reaction solution was a yellowish-green transparent liquid'"
@@ -627,7 +627,7 @@ values:                                        # values by hand from the free te
       document: "X: ELN eLabFTW 7849, the record's text opens with the link 'https://pubs.acs.org/doi/10.1021/acs.iecr.5c01863' - the literature procedure these planned values repeat"
       value: "X: ELN eLabFTW 7849, step 5 'dried at 110 °C for 12 h'"
       unit: "X: ELN eLabFTW 7849, step 5 'dried at 110 °C for 12 h'"
-      kind: "C: the duration of the literature procedure - planned (assumed by Claude Code)"
+      kind: "C: the duration of the literature procedure - planned (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
       determined_by: "C: the plan (assumed by Claude Code)"
 
   - at: task:Adding FDCA and thionyl chloride
@@ -638,8 +638,8 @@ values:                                        # values by hand from the free te
     exact: false
     determined_by: Assuming the times of the experiment
     source:
-      upper: "E: ELN eLabFTW 7849, changelog: the steps were ticked as finished on 19.02.2026 at 14:05:18 and 14:05:20 (and, after an edit on 20.02.2026 08:45, again at 12:06:01) - which tick belongs to which step the log does not say, so the later one bounds both; done before they were ticked (assumed by Claude Code, 04.10.2026)"
-      kind: "C: an upper bound from the ELN log - assumed, as the times of the experiment (Claude Code, 04.10.2026)"
+      upper: "E: ELN eLabFTW 7849, changelog: the steps were ticked as finished on 19.02.2026 at 14:05:18 and 14:05:20 (and, after an edit on 20.02.2026 08:45, again at 12:06:01) - which tick belongs to which step the log does not say, so the later one bounds both; done before they were ticked (assumed by Claude Code, 04.10.2026), confirmed by Laura Fadler on 29.11.2026"
+      kind: "C: an upper bound from the ELN log - assumed, as the times of the experiment (Claude Code, 04.10.2026), confirmed by Laura Fadler on 29.11.2026"
       exact: "C: only a bound - the step was done before it was ticked"
       determined_by: "C: the assumption of the times of the experiment"
   - at: task:Stirring the mixture
@@ -650,8 +650,8 @@ values:                                        # values by hand from the free te
     exact: false
     determined_by: Assuming the times of the experiment
     source:
-      upper: "E: ELN eLabFTW 7849, changelog: the steps were ticked as finished on 19.02.2026 at 14:05:18 and 14:05:20 (and, after an edit on 20.02.2026 08:45, again at 12:06:01) - which tick belongs to which step the log does not say, so the later one bounds both; done before they were ticked (assumed by Claude Code, 04.10.2026)"
-      kind: "C: an upper bound from the ELN log - assumed, as the times of the experiment (Claude Code, 04.10.2026)"
+      upper: "E: ELN eLabFTW 7849, changelog: the steps were ticked as finished on 19.02.2026 at 14:05:18 and 14:05:20 (and, after an edit on 20.02.2026 08:45, again at 12:06:01) - which tick belongs to which step the log does not say, so the later one bounds both; done before they were ticked (assumed by Claude Code, 04.10.2026), confirmed by Laura Fadler on 29.11.2026"
+      kind: "C: an upper bound from the ELN log - assumed, as the times of the experiment (Claude Code, 04.10.2026), confirmed by Laura Fadler on 29.11.2026"
       exact: "C: only a bound - the step was done before it was ticked"
       determined_by: "C: the assumption of the times of the experiment"
   - at: task:Adding DMF
@@ -662,8 +662,8 @@ values:                                        # values by hand from the free te
     exact: false
     determined_by: Assuming the times of the experiment
     source:
-      upper: "E: ELN eLabFTW 7849, changelog: the steps were ticked as finished on 19.02.2026 at 14:05:18 and 14:05:20 (and, after an edit on 20.02.2026 08:45, again at 12:06:01) - which tick belongs to which step the log does not say, so the later one bounds both; done before they were ticked (assumed by Claude Code, 04.10.2026)"
-      kind: "C: an upper bound from the ELN log - assumed, as the times of the experiment (Claude Code, 04.10.2026)"
+      upper: "E: ELN eLabFTW 7849, changelog: the steps were ticked as finished on 19.02.2026 at 14:05:18 and 14:05:20 (and, after an edit on 20.02.2026 08:45, again at 12:06:01) - which tick belongs to which step the log does not say, so the later one bounds both; done before they were ticked (assumed by Claude Code, 04.10.2026), confirmed by Laura Fadler on 29.11.2026"
+      kind: "C: an upper bound from the ELN log - assumed, as the times of the experiment (Claude Code, 04.10.2026), confirmed by Laura Fadler on 29.11.2026"
       exact: "C: only a bound - the step was done before it was ticked"
       determined_by: "C: the assumption of the times of the experiment"
   - at: Reaction_Mixture/Gas_Phase
@@ -677,8 +677,8 @@ values:                                        # values by hand from the free te
     document: "https://doi.org/10.1021/acs.iecr.5c01863"
     source:
       upper: "X: ELN eLabFTW 7849, step 4 'distilled under reduced pressure' - below atmospheric pressure (101.325 kPa); no number given (Laura Fadler, 04.10.2026)"
-      unit: "C: the unit of the atmospheric pressure the bound is (Claude Code)"
-      kind: "C: the condition of the literature procedure the step repeats - planned (assumed by Claude Code)"
+      unit: "C: the unit of the atmospheric pressure the bound is (Claude Code), confirmed by Laura Fadler on 29.11.2026"
+      kind: "C: the condition of the literature procedure the step repeats - planned (assumed by Claude Code), confirmed by Laura Fadler on 29.11.2026"
       exact: "C: 'reduced' - only a bound"
       document: "X: ELN eLabFTW 7849, the record's text opens with the link 'https://pubs.acs.org/doi/10.1021/acs.iecr.5c01863' - the literature procedure these planned values repeat"
   - at: Isolated_Product/Product_Phase
@@ -705,11 +705,11 @@ open:                                          # questions the adapter cannot an
     question: Which tasks are part of Establishing the values? Separated by ';'
     options: [Planning the series, Weighing FDCA and thionyl chloride, Heating to reflux, Purging with nitrogen]
     answer: Weighing FDCA and thionyl chloride
-    source: "C: at series level only the weighing - 'Observing the colour of the reaction solution' exists only in experiment 1 (it determines the end of its reflux), where the generator places it under Establishing the values itself (Claude Code, 03.10.2026)"
+    source: "C: at series level only the weighing - 'Observing the colour of the reaction solution' exists only in experiment 1 (it determines the end of its reflux), where the generator places it under Establishing the values itself (Claude Code, 03.10.2026), confirmed by Laura Fadler on 29.11.2026"
 files:                                         # the ELN export as a file of the crate (04.10.2026)
   - name: lennards_eln.eln
     from: Planning the series
     creator: ''
     source:
-      from: "C: assumed - the record the export holds was written in the planning of the series; that the export comes from a task is decided by Laura Fadler (08.10.2026, rule 4a.2: every file has a generating task), which one is assumed by Claude Code"
-      creator: "C: who exported the ELN record is not known (Claude Code, 04.10.2026)"
+      from: "C: assumed - the record the export holds was written in the planning of the series; that the export comes from a task is decided by Laura Fadler (08.10.2026, rule 4a.2: every file has a generating task), which one is assumed by Claude Code, confirmed by Laura Fadler on 29.11.2026"
+      creator: "C: who exported the ELN record is not known (Claude Code, 04.10.2026), confirmed by Laura Fadler on 29.11.2026"

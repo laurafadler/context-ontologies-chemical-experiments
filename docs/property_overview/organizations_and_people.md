@@ -43,7 +43,7 @@ Gaps:
 <a id="cpostoragecabinet"></a>
 ### cpo:StorageCabinet
 
-> A place where containers of chemicals are kept - a cabinet, a fridge, a gas cabinet, a fume hood used for storage. Not a device: it takes no part in a process. It stands in a room (cpo:locatedInsideOf a cpo:Room), and a container stands in it (cpo:locatedInsideOf). Kept in the organization library.
+> A place within a room where containers of chemicals are kept - a cabinet, a fridge, a gas cabinet, a fume hood used for storage. Not a device: it takes no part in a process. It stands in a room (cpo:locatedInsideOf a cpo:Room), and a container stands in it (cpo:locatedInsideOf). Kept in the organization library.
 
 | Property | Template (0) | Fixed (7) | Series (0) | Experiment (0) |
 |---|---|---|---|---|
