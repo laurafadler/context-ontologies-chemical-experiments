@@ -1,7 +1,7 @@
 === SHACL-Baseline (inference=none, crate=projects/amidation_ai4green_ai4_001/crate_completed/ro-crate-metadata.json) ===
 Loaded files:
-  projects\amidation_ai4green_ai4_001\crate_completed\ro-crate-metadata.json: 13861 triples
-  ontologies\ChemicalProcessOntology.rdf: 2620 triples
+  projects\amidation_ai4green_ai4_001\crate_completed\ro-crate-metadata.json: 13865 triples
+  ontologies\ChemicalProcessOntology.rdf: 2621 triples
   ontologies\HigherLevelOntology.rdf: 1187 triples
   libraries\assumption_library.jsonld: 77 triples
   libraries\chemical_entity_library.jsonld: 718 triples
@@ -18,7 +18,7 @@ Loaded files:
   libraries\reaction_library.jsonld: 2382 triples
   libraries\software_library.jsonld: 3 triples
   types from other crates: 31 (for 13 nodes the libraries or the crate point at)
-Data graph in total: 49700 triples
+Data graph in total: 49705 triples
 
 Requirement                                               Count  Severity
 hlo:Phase_Time_R2                                             2  Warning

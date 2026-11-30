@@ -511,7 +511,10 @@
       ],
       "name": "pba_synthesis",
       "description": "Synthesis of Prussian blue analogues (PBA) by co-precipitation in the K1 Start annular flow reactor of Lab 208 (Accelerated Materials). Solution A (potassium ferrocyanide) and solution B (nickel(II) chloride, in experiment 2 mixed with manganese(II) nitrate) are poured from stock solutions made up beforehand into two 500 mL bottles and pumped into the coaxial capillaries of the reactor, with compressed air as the core gas; the PBA precipitates from the ions in the mixing zone and is collected as a suspension in a beaker. Experiment 1: nickel; experiment 2: nickel and manganese. Planned by Meng Kong, performed by Chuyue Li.",
-      "datePublished": "2026-11-01T23:09:20.978573+00:00"
+      "datePublished": "2026-11-01T23:09:20.978573+00:00",
+      "license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
     },
     {
       "@id": "crate:pba_synthesis/ExperimentalSeries",
@@ -529024,6 +529027,12 @@
           "@id": "crate:pba_synthesis/Library_ontology_library"
         }
       ]
+    },
+    {
+      "@id": "https://creativecommons.org/licenses/by/4.0/",
+      "@type": "CreativeWork",
+      "name": "CC BY 4.0",
+      "description": "Creative Commons Attribution 4.0 International"
     }
   ]
 }

@@ -187,6 +187,10 @@ task. An `input` of a calculation must be
 a value of the sheet (`check_sheet.py` reports it otherwise).
 
 Smaller fields of their own:
+- `licence` in `series`: the IRI of the crate's licence (e.g. `https://creativecommons.org/licenses/by/4.0/`), one of
+  `LICENCES` in `creation/root_node_functions.py`. Not an answer of the adapter: the generator reads it from the sheet
+  at the end of a run and writes `license` at `./` and the licence entity (`set_licence`); for a finished crate,
+  `generator/workflow/set_crate_licence.py` does the same without building it anew.
 - `device_settings`: per device its `operation_mode` (for the series, or `{1: Batch, 2: Flow}`), and `content` - the
   content of the Material Library the series drew from, when the device has held several one after the other and the
   start of the first experiment does not decide (question `library_content`, rule 2.15).

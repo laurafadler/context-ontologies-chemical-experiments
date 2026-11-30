@@ -143,7 +143,7 @@ Unless stated otherwise, the contents of this repository are licensed under the
 Third-party material keeps its own licence:
 - `projects/amidation_ai4green_ai4_001/input/eln/ai4green_export_workbook_2024-08-27.eln` (and its copy in
   `input/additional_files_for_crate/`): example export from
-  [TheELNFileFormat](https://github.com/TheELNConsortium/TheELNFileFormat), MIT licence.
+  [TheELNFileFormat](https://github.com/TheELNConsortium/TheELNFileFormat), MIT licence. The crate built from this export is licensed under MIT as well.
 - `projects/fdca_cl2_elabftw_7849/` and `projects/fdca_cl2_elabftw_7849_all_steps/`: based on an eLabFTW
   export licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); these
   folders are licensed under CC BY-NC-SA 4.0 as well.

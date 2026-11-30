@@ -1002,7 +1002,9 @@ and does not need to be attached anywhere.
 The file is called `ro-crate-metadata.json`, and the dataset `./` names its parts with
 `hasPart` (schema.org, as RO-Crate requires) instead of `dcterms:hasPart` and carries `name`,
 `description` (that of the series) and `datePublished` (the run); inside the crate `dcterms:hasPart` stays
-(a device and its parts - schema:hasPart is too narrow). The licence is still open. The ELN
+(a device and its parts - schema:hasPart is too narrow). `./` carries the licence of the crate, `license`
+{"@id": <IRI>} - the field `licence` of the setup sheet - and the licence is a contextual entity of its own
+(`CreativeWork` with `name` and `description`, not in `hasPart`; `creation/root_node_functions.py: set_licence`). The ELN
 export itself is a file of the crate (`.eln`, `cpo:File`, `application/vnd.eln+zip`), dated with its own
 export date, with a description. **Every key a term of the `@context`** (RO-Crate 1.3, compact form): when
 saving, `helpers/file_handling.py: add_key_terms` writes every prefixed key used as a

@@ -19,8 +19,8 @@
         <owl:versionInfo xml:lang="en">1.0</owl:versionInfo>
         <dcterms:title xmlns:dcterms="http://purl.org/dc/terms/" xml:lang="en">Chemical Process Ontology (CPO)</dcterms:title>
         <dcterms:creator xmlns:dcterms="http://purl.org/dc/terms/">Laura Fadler</dcterms:creator>
-        <dcterms:description xmlns:dcterms="http://purl.org/dc/terms/" xml:lang="en">Describes chemical experiments for RO-Crates: devices with their forms, ports and body materials, materials and their phases, chemical entities, reactions, transfers between phases, energy fields, and the tasks of a procedure with their times. Built on the Higher Level Ontology (HLO), which provides the levels (Fixed, series, experiment), the roles of a value (Actual, Evidence, Reference) and the context requirements. HLO and CPO refer to each other's terms without owl:imports; the generator and the SHACL check always load both. The license is added before a publication.</dcterms:description>
-        <rdfs:comment xml:lang="en">Before anything is published, a license (dcterms:license) has to be added here.</rdfs:comment>
+        <dcterms:description xmlns:dcterms="http://purl.org/dc/terms/" xml:lang="en">Describes chemical experiments for RO-Crates: devices with their forms, ports and body materials, materials and their phases, chemical entities, reactions, transfers between phases, energy fields, and the tasks of a procedure with their times. Built on the Higher Level Ontology (HLO), which provides the levels (Fixed, series, experiment), the roles of a value (Actual, Evidence, Reference) and the context requirements. HLO and CPO refer to each other's terms without owl:imports; the generator and the SHACL check always load both.</dcterms:description>
+        <dcterms:license xmlns:dcterms="http://purl.org/dc/terms/" rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     </owl:Ontology>
     
 

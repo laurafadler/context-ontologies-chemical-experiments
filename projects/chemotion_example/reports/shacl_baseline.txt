@@ -1,7 +1,7 @@
 === SHACL-Baseline (inference=none, crate=projects/chemotion_example/crate_completed/ro-crate-metadata.json) ===
 Loaded files:
-  projects\chemotion_example\crate_completed\ro-crate-metadata.json: 44271 triples
-  ontologies\ChemicalProcessOntology.rdf: 2620 triples
+  projects\chemotion_example\crate_completed\ro-crate-metadata.json: 44275 triples
+  ontologies\ChemicalProcessOntology.rdf: 2621 triples
   ontologies\HigherLevelOntology.rdf: 1187 triples
   libraries\assumption_library.jsonld: 77 triples
   libraries\chemical_entity_library.jsonld: 718 triples
@@ -18,7 +18,7 @@ Loaded files:
   libraries\reaction_library.jsonld: 2382 triples
   libraries\software_library.jsonld: 3 triples
   types from other crates: 28 (for 11 nodes the libraries or the crate point at)
-Data graph in total: 80103 triples
+Data graph in total: 80108 triples
 
 Requirement                                               Count  Severity
 

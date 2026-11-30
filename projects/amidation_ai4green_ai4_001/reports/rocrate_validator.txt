@@ -1,9 +1,7 @@
 RO-Crate validator (roc-validator 0.12.1), profile RO-Crate 1.3, severity 'required', availability
-checks skipped - run on 14.10.2026 by Claude Code. Passed: False. Issues: 1.
+checks skipped - run on 29.11.2026 by Claude Code. Passed: True. Issues: 0.
+Checks: 63 passed, 0 failed, 3 skipped (ro-crate-1.3_9.1, ro-crate-1.3_21.1, ro-crate-1.3_22.1 - availability).
 
-count  severity     check                     example message
-
-    1  REQUIRED     ro-crate-1.3_13.3         The Root Data Entity MUST have a `license` property (as specified by schema.org).
-
-The missing licence is known: it is entered by hand before a publication
-(docs/things_to_implement_after_me.md).
+The licence (license at './') was entered on 29.11.2026 from the setup sheet (series.licence)
+with generator/workflow/set_crate_licence.py, without building the crate anew.
+Command: rocrate-validator validate <crate folder> --profile-identifier ro-crate-1.3 --no-auto-profile --requirement-severity required --skip-availability-check --verbose --output-format json

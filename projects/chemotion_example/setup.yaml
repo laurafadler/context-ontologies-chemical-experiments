@@ -34,7 +34,9 @@ series:
     stainless steel autoclave under 50 bar hydrogen at 151 °C for 3 h; the lignin goes into the methanol as a phenolic oil
     (mainly 4-propylguaiacol), the cellulose stays behind as a solid pulp. Two runs on two batches of wood - the reactions
     LCJ-R5 and LCJ-R8 of Congjian Lin's Chemotion collection 'Experiment', given as an example of a Chemotion export.
+  licence: https://creativecommons.org/licenses/by/4.0/  # licence of the crate (license at './'), the IRI of the README
   source:
+    licence: "C: CC BY 4.0, as given in the README of the thesis repository (Laura Fadler, 29.11.2026)"
     short_name: "C: identifier chosen for the crate (Laura Fadler, 2026-10-05)"
     description: "X: ELN Chemotion LCJ-R5 and LCJ-R8, names, descriptions, conditions and the segment 'Reaction Details' (written by Claude Code, 05.10.2026), confirmed by Laura Fadler on 29.11.2026"
     completed: "C: the export is a snapshot of the two records (Laura Fadler, 05.10.2026)"

@@ -34,7 +34,7 @@ from creation.reaction_functions import complete_all_reactions
 from creation.task_functions import complete_all_tasks
 from creation.media_object_functions import create_all_media_objects
 from creation.ontology_snapshot_functions import create_ontology_snapshot
-from creation.root_node_functions import link_root_parts, finish_root_dataset, name_unnamed_entities
+from creation.root_node_functions import link_root_parts, finish_root_dataset, name_unnamed_entities, licence_of_series, set_licence
 from creation.library_snapshot_functions import create_library_snapshot
 from creation.device_usage_functions import record_device_usage, ask_emptied_containers
 from helpers.git_functions import ensure_libraries_committed, commit_library_changes
@@ -196,6 +196,14 @@ def main():
     name_unnamed_entities(datagraph, current_crate_identifier())
     keep_creation_date(datagraph, datetime.now(timezone.utc).isoformat())
     finish_root_dataset(datagraph, datetime.now(timezone.utc).isoformat())
+    # The licence of the crate (RO-Crate REQUIRED), from the field series.licence of the setup sheet - the same
+    # function enters it into a finished crate (generator/workflow/set_crate_licence.py).
+    licence = licence_of_series(current_crate_identifier())
+    if licence:
+        set_licence(datagraph, licence)
+    else:
+        print("\n[licence] WARNING: the setup sheet names no licence (series.licence) - the crate is saved "
+              "without one, and the RO-Crate validator will report the missing `license`.")
     check_earlier_content_kept(datagraph)
 
     # RO-Crate 1.3: every key a term of the @context (helpers/file_handling.py: add_key_terms).

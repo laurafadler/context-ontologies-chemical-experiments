@@ -589,7 +589,10 @@
       ],
       "name": "hydrogenation_rdy_2026_09",
       "description": "Batch hydrogenation of adiponitrile (RDY) towards hexamethylenediamine over a platinum catalyst in water and isopropanol, in the stirred, cooled reactor vessel001 of Lab 109: hydrogen sparged at controlled pressure, the temperature controlled, pressure, temperature and hydrogen uptake logged, the final reaction mixture analysed by GC. Recorded by hand and in the logged data of the reactor - there is no ELN record.",
-      "datePublished": "2026-11-08T07:35:07.737190+00:00"
+      "datePublished": "2026-11-08T07:35:07.737190+00:00",
+      "license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
     },
     {
       "@id": "crate:hydrogenation_rdy_2026_09/ExperimentalSeries",
@@ -304822,6 +304825,12 @@
           "@id": "crate:hydrogenation_rdy_2026_09/Library_ontology_library"
         }
       ]
+    },
+    {
+      "@id": "https://creativecommons.org/licenses/by/4.0/",
+      "@type": "CreativeWork",
+      "name": "CC BY 4.0",
+      "description": "Creative Commons Attribution 4.0 International"
     }
   ]
 }

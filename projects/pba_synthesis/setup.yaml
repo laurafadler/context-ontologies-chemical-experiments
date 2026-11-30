@@ -35,7 +35,9 @@ series:
     500 mL bottles and pumped into the coaxial capillaries of the reactor, with compressed air as the core gas;
     the PBA precipitates from the ions in the mixing zone and is collected as a suspension in a beaker.
     Experiment 1: nickel; experiment 2: nickel and manganese. Planned by Meng Kong, performed by Chuyue Li.
+  licence: https://creativecommons.org/licenses/by/4.0/  # licence of the crate (license at './'), the IRI of the README
   source:
+    licence: "C: CC BY 4.0, as given in the README of the thesis repository (Laura Fadler, 29.11.2026)"
     short_name: "C: identifier chosen for the crate (Laura Fadler, 2026-10-05)"
     eln_records: "C: the series has no ELN record (Laura Fadler, 2026-10-05)"
     description: "C: written by Claude Code from the notes of the series and the stock solutions (Laura Fadler, Meng Kong, 2026-10-05/06/07), confirmed by Laura Fadler on 29.11.2026"

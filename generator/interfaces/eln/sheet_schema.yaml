@@ -72,6 +72,7 @@ series:
     eln_records:         {list: true, doc: "one core file per conducted experiment - or 'none': the series has no ELN record", property: "schema:subjectOf (experiment)"}
     description:         {doc: "what the series is about and where its record comes from - otherwise built from the core files (title, record), or asked", property: "schema:description"}
     conducted_experiments: {required: true, when: {missing_or_none: eln_records}, doc: "experiments conducted so far - without an ELN record per experiment", property: "dcterms:hasPart"}
+    licence:     {required: true, doc: "licence of the crate, the IRI of the licence (e.g. https://creativecommons.org/licenses/by/4.0/) - one of LICENCES in creation/root_node_functions.py; read by the generator itself, not by the adapter", property: "license (./) and a CreativeWork for the licence"}
 
 people:
   fields:

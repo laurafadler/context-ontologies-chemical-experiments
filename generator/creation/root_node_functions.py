@@ -83,7 +83,7 @@ def finish_root_dataset(datagraph: dict, now: str):
     Inside the crate the parts stay dcterms:hasPart (a device and its parts, a snapshot and its
     files): schema:hasPart is narrower (a CreativeWork's parts) and does not fit a device. Only the
     root uses the RO-Crate property, so that RO-Crate tools find the parts.
-    The licence is still open (docs/things_to_implement_after_me.md) - left out rather than guessed."""
+    The licence is set right after this by set_licence (field `licence` of the setup sheet, rule 4a.3)."""
     root = find_entity(datagraph, "./")
     if root is None:
         return
@@ -103,3 +103,70 @@ def finish_root_dataset(datagraph: dict, now: str):
         if description:
             root["description"] = description
     root["datePublished"] = now
+
+
+# ---------------------------------------------------------------------------
+# Licence of the crate (RO-Crate 1.3: the Root Data Entity MUST have a `license`)
+# ---------------------------------------------------------------------------
+
+# The licences a crate can carry: IRI -> (name, description) of its contextual entity. RO-Crate recommends
+# the licence as a contextual entity of its own (@type CreativeWork, with name and description), the
+# root pointing at it with {"@id": <IRI>}. The IRI is the one the README of the repository names. A licence
+# that is not in this table stops the run: add it here first, with its name and description.
+LICENCES = {
+    "https://creativecommons.org/licenses/by/4.0/":
+        ("CC BY 4.0", "Creative Commons Attribution 4.0 International"),
+    "https://creativecommons.org/licenses/by-nc-sa/4.0/":
+        ("CC BY-NC-SA 4.0", "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International"),
+    "https://opensource.org/licenses/MIT":
+        ("MIT", "MIT License"),
+}
+
+
+def licence_of_series(identifier: str):
+    """The licence IRI of the series: the field `licence` in the section `series` of its setup sheet
+    (projects/<identifier>/setup.yaml). None if there is no sheet or the field is empty."""
+    import yaml
+    import path_definitions
+    sheet_path = path_definitions.setup_sheet_path(identifier)
+    if not sheet_path.exists():
+        return None
+    sheet = yaml.safe_load(sheet_path.read_text(encoding="utf-8")) or {}
+    licence = (sheet.get("series") or {}).get("licence")
+    return str(licence).strip() if licence else None
+
+
+def set_licence(datagraph: dict, iri: str):
+    """Set the licence of the crate: `license` {"@id": iri} at the root dataset "./" and a contextual
+    entity for the licence (@type CreativeWork, name, description from LICENCES), appended at the end of
+    the graph. The licence entity is not a part of the crate (no hasPart).
+
+    Idempotent: run twice, the crate stays the same. A licence entity set earlier for another licence of
+    the table is taken out, if nothing else points at it. Returns (root licence, licence entity) as they
+    are now in the crate."""
+    if iri not in LICENCES:
+        raise ValueError(f"Unknown licence {iri!r} - add it to LICENCES in creation/root_node_functions.py "
+                         f"(known: {', '.join(LICENCES)})")
+    root = find_entity(datagraph, "./")
+    if root is None:
+        raise ValueError("No root dataset './' in the crate.")
+    graph = datagraph.setdefault("@graph", [])
+
+    # A licence of the table set earlier and now replaced: its entity goes, unless something else uses it.
+    earlier = (root.get("license") or {}).get("@id") if isinstance(root.get("license"), dict) else None
+    root["license"] = {"@id": iri}
+    if earlier and earlier != iri and earlier in LICENCES:
+        still_used = any(earlier in str(value) for entity in graph if entity.get("@id") != earlier
+                         for value in entity.values())
+        if not still_used:
+            graph[:] = [entity for entity in graph if entity.get("@id") != earlier]
+
+    name, description = LICENCES[iri]
+    entity = find_entity(datagraph, iri)
+    if entity is None:
+        entity = {"@id": iri}
+        graph.append(entity)
+    entity["@type"] = "CreativeWork"
+    entity["name"] = name
+    entity["description"] = description
+    return root["license"], entity

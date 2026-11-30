@@ -105,7 +105,8 @@ python generator/workflow/check_context_requirements_consistency.py
 Open `projects/<identifier>/setup.yaml` and fill in, top to bottom:
 
 1. `source` - who entered the sheet, and when (set by `--by`).
-2. `series` - `description`, `completed` (no further experiment?), `planned_experiments`.
+2. `series` - `description`, `completed` (no further experiment?), `planned_experiments`, `licence` (the IRI of
+   the crate's licence, e.g. `https://creativecommons.org/licenses/by/4.0/`).
 3. `people` - `creator` (planned) and `experimenter` (performed), names as in the People Library.
 4. `devices` - the device exemplars used.
 5. `materials` - what is in each device: phases, their state, species, solvents.

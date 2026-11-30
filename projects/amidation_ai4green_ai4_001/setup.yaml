@@ -16,7 +16,9 @@ series:
   planned_experiments:                         # empty = unknown
   completed: true
   eln_records: [core/AI4Green_AI4-001.json]          # relative to this sheet, one record per experiment
+  licence: https://opensource.org/licenses/MIT # licence of the crate (license at './'), the IRI of the README
   source:
+    licence: "C: MIT for the whole crate, the licence of the AI4Green example export of TheELNFileFormat (decided by Laura Fadler, 29.11.2026)"
     short_name: "C: identifier chosen for the crate"
 
 people:                                        # who planned (creator), who performed (experimenter) - names

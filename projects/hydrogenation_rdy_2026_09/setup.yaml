@@ -11,7 +11,9 @@ series:
     isopropanol, in the stirred, cooled reactor vessel001 of Lab 109: hydrogen sparged at controlled pressure, the
     temperature controlled, pressure, temperature and hydrogen uptake logged, the final reaction mixture analysed by GC.
     Recorded by hand and in the logged data of the reactor - there is no ELN record.
+  licence: https://creativecommons.org/licenses/by/4.0/  # licence of the crate (license at './'), the IRI of the README
   source:
+    licence: "C: CC BY 4.0, as given in the README of the thesis repository (Laura Fadler, 29.11.2026)"
     description: "C: suggested by Claude Code from the setup sheet, adapted by Laura Fadler (04.10.2026), confirmed by Laura Fadler on 29.11.2026"
     eln_records: "C: no ELN record - the series was not recorded in an ELN (Laura Fadler, 05.10.2026)"
 none:                                          # what explicitly does NOT exist (N25: emptied)

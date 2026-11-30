@@ -17,8 +17,8 @@
         <owl:versionInfo xml:lang="en">1.0</owl:versionInfo>
         <dcterms:title xmlns:dcterms="http://purl.org/dc/terms/" xml:lang="en">Higher Level Ontology (HLO)</dcterms:title>
         <dcterms:creator xmlns:dcterms="http://purl.org/dc/terms/">Laura Fadler</dcterms:creator>
-        <dcterms:description xmlns:dcterms="http://purl.org/dc/terms/" xml:lang="en">The upper layer of the Chemical Process Ontology (CPO): the levels on which something is described (hlo:Scope - Fixed library entries, the series, one experiment - linked by hlo:specializationOf), the roles of a value (hlo:Actual with its hlo:Evidence or hlo:Reference and their types), and the context matrix (hlo:ContextAspect) with the ContextRequirements that the SHACL shapes in shapes/ContextRequirementShapes.ttl check. HLO and CPO refer to each other's terms without owl:imports; the generator and the SHACL check always load both. Separating a domain-independent core of the HLO is future work. The license is added before a publication.</dcterms:description>
-        <rdfs:comment xml:lang="en">Before anything is published, a license (dcterms:license) has to be added here.</rdfs:comment>
+        <dcterms:description xmlns:dcterms="http://purl.org/dc/terms/" xml:lang="en">The upper layer of the Chemical Process Ontology (CPO): the levels on which something is described (hlo:Scope - Fixed library entries, the series, one experiment - linked by hlo:specializationOf), the roles of a value (hlo:Actual with its hlo:Evidence or hlo:Reference and their types), and the context matrix (hlo:ContextAspect) with the ContextRequirements that the SHACL shapes in shapes/ContextRequirementShapes.ttl check. HLO and CPO refer to each other's terms without owl:imports; the generator and the SHACL check always load both. Separating a domain-independent core of the HLO is future work.</dcterms:description>
+        <dcterms:license xmlns:dcterms="http://purl.org/dc/terms/" rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     </owl:Ontology>
     
 

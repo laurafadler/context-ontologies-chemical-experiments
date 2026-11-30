@@ -24,7 +24,9 @@ series:
     https://research.eln.rwth-aachen.de/experiments.php?mode=view&id=7849), exported as lennards_eln.eln: the
     chlorination of 2,5-furandicarboxylic acid with thionyl chloride, DMF as catalyst, after the literature
     procedure https://doi.org/10.1021/acs.iecr.5c01863. Variant: all six steps as if performed - only steps 1 and 2 are ticked in the record; steps 3 to 6 (reflux, distilling, recrystallizing, drying) assumed done as written.
+  licence: https://creativecommons.org/licenses/by-nc-sa/4.0/  # licence of the crate (license at './'), the IRI of the README
   source:
+    licence: "C: CC BY-NC-SA 4.0, the licence of the eLabFTW export (given by Lennard Schulte), as given in the README of the thesis repository (Laura Fadler, 29.11.2026)"
     description: "X: ELN eLabFTW 7849, title, category, team, link and the record's text (written by Claude Code, 04.10.2026), confirmed by Laura Fadler on 29.11.2026"
     short_name: "C: identifier chosen for the crate (Laura Fadler, 03.10.2026)"
     completed: "C: completed - the case study (variant: all six steps as if performed) is a snapshot of record 7849; the further record of the export (8218) would be a series of its own. (decided by Claude Code, confirmed by Laura Fadler on 29.11.2026)"

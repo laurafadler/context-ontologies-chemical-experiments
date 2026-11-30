@@ -107,6 +107,7 @@ series:
   planned_experiments:                         # experiments planned in total; empty = not known
   completed: false                             # true when no further experiment will follow
 {experiments_block}  description:                                 # what the series is about; empty = built from the ELN records, or asked
+  licence:                                     # licence of the crate, its IRI (e.g. https://creativecommons.org/licenses/by/4.0/)
   source:
     short_name: {short_name_source}
 

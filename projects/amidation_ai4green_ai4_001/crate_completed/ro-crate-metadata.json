@@ -441,7 +441,10 @@
       ],
       "name": "amidation_ai4green_ai4_001",
       "description": "Amidation - AI4Green 1.6.0, record AI4-001, exported as ai4green_export_workbook_2024-08-27.eln.",
-      "datePublished": "2026-11-01T23:11:11.397045+00:00"
+      "datePublished": "2026-11-01T23:11:11.397045+00:00",
+      "license": {
+        "@id": "https://opensource.org/licenses/MIT"
+      }
     },
     {
       "@id": "crate:amidation_ai4green_ai4_001/ExperimentalSeries",
@@ -40584,6 +40587,12 @@
           "@id": "crate:amidation_ai4green_ai4_001/Library_ontology_library"
         }
       ]
+    },
+    {
+      "@id": "https://opensource.org/licenses/MIT",
+      "@type": "CreativeWork",
+      "name": "MIT",
+      "description": "MIT License"
     }
   ]
 }
